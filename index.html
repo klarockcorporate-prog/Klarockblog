@@ -187,7 +187,7 @@ fbq('track', 'PageView');
 <section id="propiedades" class="sec">
   <div class="wrap">
     <h2>Inventario</h2>
-    <p class="lead">Inmuebles que manejamos hoy en Nuevo León, Sonora, Sinaloa, Jalisco y Baja California. Si no ves lo que buscas, pregunta: parte de nuestro inventario no se publica.</p>
+    <p class="lead">Inmuebles que manejamos hoy en Nuevo León, Estado de México, Sonora, Sinaloa, Jalisco y Baja California. Si no ves lo que buscas, pregunta: parte de nuestro inventario no se publica.</p>
     <div class="filters">
       <div><label for="sel-tipo">Tipo de inmueble</label><div id="filtro-tipo"></div></div>
       <div><label for="sel-corredor">Región</label><div id="filtro-corredor"></div></div>
@@ -348,6 +348,8 @@ fbq('track', 'PageView');
 
   // Inventario real. Ve agregando cada propiedad nueva a este arreglo.
   const properties = [
+    { name: 'Nave Industrial A — ecoPARAGON, Lerma', city: 'Lerma, Estado de México', size: '15,180.38 m²', type: 'Nave Industrial', corridor: 'Centro', status: 'En obra', mode: 'Renta', url: 'nave-ecoparagon-lerma-estado-de-mexico.html', lat: 19.35, lng: -99.53,
+      photos: ['assets/images/properties/ecoparagon-lerma/render-nave.jpg', 'assets/images/properties/ecoparagon-lerma/render-oficinas.jpg', 'assets/images/properties/ecoparagon-lerma/plan-maestro.jpg', 'assets/images/properties/ecoparagon-lerma/obra-aerea.jpg'] },
     { name: 'Nave Industrial El Cardenal — Culiacán', city: 'Culiacán, Sinaloa', size: '2,006 m²', type: 'Nave Industrial', corridor: 'Pacífico', status: 'Entrega 2026', mode: 'Renta', url: 'nave-cardenal-culiacan.html', lat: 24.8091, lng: -107.3940,
       photos: [
         'assets/images/properties/cardenal-culiacan/interior-2.jpeg',
@@ -466,7 +468,7 @@ fbq('track', 'PageView');
       (state.tipo === 'Todos' || p.type === state.tipo) &&
       (state.corredor === 'Todos' || p.corridor === state.corredor)
     );
-    const order = ['nave-cienega', 'nave-san-luis', 'nave-edificio1', 'naves-parque', 'nave-cardenal', 'terreno-38', 'terreno-blvd', 'terreno-camaron'];
+    const order = ['nave-cienega', 'nave-ecoparagon', 'nave-san-luis', 'nave-edificio1', 'naves-parque', 'nave-cardenal', 'terreno-38', 'terreno-blvd', 'terreno-camaron'];
     const rank = p => { const k = order.findIndex(o => p.url.startsWith(o)); return k < 0 ? order.length : k; };
     const singles = filtered.filter(p => !isParkUnit(p)).sort((a, b) => rank(a) - rank(b));
     const units = filtered.filter(isParkUnit);
