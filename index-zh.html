@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#0b1626">
+<meta name="theme-color" content="#0b1f3a">
 <title>Klarock 企业地产 | 墨西哥工业与商业地产服务</title>
 <meta name="description" content="Klarock 为进驻墨西哥的全球企业管理企业地产组合，销售工业与商业地产，并提供选址与扩张顾问服务。">
 <link rel="canonical" href="https://klarock.mx/index-zh.html">
@@ -59,33 +59,11 @@
 <!-- 字体 -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <!-- Leaflet（地图） -->
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
 
-<style>
-  html { scroll-behavior: smooth; }
-  body { background:#0b1626; }
-  .bg-grid {
-    background-image:
-      linear-gradient(rgba(212,180,95,0.06) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(212,180,95,0.06) 1px, transparent 1px);
-    background-size: 48px 48px;
-  }
-  .hero-glow {
-    background: radial-gradient(60% 60% at 75% 20%, rgba(212,180,95,0.16) 0%, rgba(11,22,38,0) 70%);
-  }
-  .card-hover { transition: transform .35s ease, border-color .35s ease, box-shadow .35s ease; }
-  .card-hover:hover { transform: translateY(-4px); border-color: rgba(212,180,95,0.5); box-shadow: 0 20px 40px -20px rgba(0,0,0,0.6); }
-  .nav-blur { backdrop-filter: blur(10px); }
-  ::selection { background: #d4b45f; color: #0b1626; }
-  /* Mapa: oscurece los tiles claros de OpenStreetMap para igualar el tema del sitio */
-  #properties-map .leaflet-tile-pane { filter: invert(100%) hue-rotate(180deg) brightness(1.2) contrast(1.2) saturate(.5); }
-  #properties-map { background: #1b1f26; }
-</style>
 <link rel="stylesheet" href="assets/css/tailwind.css">
-<style>html,.font-sans{font-family:"Noto Sans SC",ui-sans-serif,system-ui,sans-serif}</style>
 <!-- Google Analytics 4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-8R4KR50Q9C"></script>
 <script>
@@ -108,823 +86,104 @@ fbq('init', '288640598135718');
 try { if (localStorage.getItem('klarock_cookie_consent') === 'granted') fbq('consent', 'grant'); } catch (e) {}
 fbq('track', 'PageView');
 </script>
+<link rel="preload" as="image" href="assets/images/web/nave-cienega-de-flores-aerial-4-1280.webp" imagesrcset="assets/images/web/nave-cienega-de-flores-aerial-4-900.webp 900w, assets/images/web/nave-cienega-de-flores-aerial-4-1280.webp 1280w" imagesizes="100vw">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/site-enhancements.css">
+<link rel="stylesheet" href="assets/css/shell.css?v=20261128">
+<link rel="stylesheet" href="assets/css/home.css?v=20261128">
+<script type="application/ld+json" id="kl-listings">{"@context":"https://schema.org","@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"Nave Industrial Clase AAA, Ciénega de Flores, Nuevo León","url":"https://klarock.mx/nave-cienega-de-flores-nuevo-leon-zh.html"},{"@type":"ListItem","position":2,"name":"Nave Industrial A, ecoPARAGON, Lerma","url":"https://klarock.mx/nave-ecoparagon-lerma-estado-de-mexico-zh.html"},{"@type":"ListItem","position":3,"name":"Nave Industrial Clase A, San Luis Río Colorado","url":"https://klarock.mx/nave-san-luis-rio-colorado-zh.html"},{"@type":"ListItem","position":4,"name":"Nave Industrial Clase A, Edificio 1, INPARK San Luis Río Colorado","url":"https://klarock.mx/nave-edificio1-inpark-san-luis-rio-colorado-zh.html"},{"@type":"ListItem","position":5,"name":"8 Naves Industriales, Parque Industrial San Ramón, Nogales","url":"https://klarock.mx/naves-parque-industrial-san-ramon-nogales-zh.html"},{"@type":"ListItem","position":6,"name":"38-Hectare Land, Tijuana–Rosarito Free Highway","url":"https://klarock.mx/terreno-38-hectareas-tijuana-rosarito-zh.html"},{"@type":"ListItem","position":7,"name":"Nave Industrial El Cardenal, Culiacán","url":"https://klarock.mx/nave-cardenal-culiacan-zh.html"},{"@type":"ListItem","position":8,"name":"Land & Commercial Asset, Blvd. Emiliano Zapata, Culiacán","url":"https://klarock.mx/terreno-blvd-emiliano-zapata-culiacan-zh.html"},{"@type":"ListItem","position":9,"name":"2 Premium Lots, Calzada Camarón Sábalo, Mazatlán","url":"https://klarock.mx/terreno-camaron-sabalo-mazatlan-zh.html"},{"@type":"ListItem","position":10,"name":"A01, Nextipac II","url":"https://klarock.mx/elite-nextipac-ii-a01-zh.html"},{"@type":"ListItem","position":11,"name":"B06, Nextipac II","url":"https://klarock.mx/elite-nextipac-ii-b06-zh.html"},{"@type":"ListItem","position":12,"name":"B18, B19, Nextipac II","url":"https://klarock.mx/elite-nextipac-ii-b18-b19-zh.html"},{"@type":"ListItem","position":13,"name":"A10, Circuito Metropolitano I","url":"https://klarock.mx/elite-circuito-metropolitano-i-a10-zh.html"},{"@type":"ListItem","position":14,"name":"B10, Circuito Metropolitano I","url":"https://klarock.mx/elite-circuito-metropolitano-i-b10-zh.html"},{"@type":"ListItem","position":15,"name":"A01, Periférico Oriente II","url":"https://klarock.mx/elite-periferico-oriente-ii-a01-zh.html"},{"@type":"ListItem","position":16,"name":"A02, Periférico Oriente II","url":"https://klarock.mx/elite-periferico-oriente-ii-a02-zh.html"},{"@type":"ListItem","position":17,"name":"A01, A02, Periférico Oriente II","url":"https://klarock.mx/elite-periferico-oriente-ii-a01-a02-zh.html"},{"@type":"ListItem","position":18,"name":"B10, Periférico Oriente II","url":"https://klarock.mx/elite-periferico-oriente-ii-b10-zh.html"},{"@type":"ListItem","position":19,"name":"D02, Periférico Oriente II","url":"https://klarock.mx/elite-periferico-oriente-ii-d02-zh.html"},{"@type":"ListItem","position":20,"name":"D02, D03, Periférico Oriente II","url":"https://klarock.mx/elite-periferico-oriente-ii-d02-d03-zh.html"}]}</script>
 </head>
 
-<body class="bg-navy-900 text-slate-200 font-sans antialiased">
-<a href="#contenido" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:bg-gold-500 focus:text-navy-950 focus:px-4 focus:py-2 focus:rounded-sm focus:font-semibold">跳转到主要内容</a>
-<!-- ============ NAV ============ -->
-<header id="site-nav" class="fixed top-0 inset-x-0 z-50 border-b border-white/0 transition-colors duration-300">
-  <div class="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between">
-    <a href="#" class="flex items-center">
-      <img src="assets/images/logo.svg" alt="Klarock Corporate Real Estate" class="h-12 w-auto" onerror="this.style.display='none'">
-    </a>
-    <nav class="hidden lg:flex items-center gap-6 xl:gap-10 text-sm font-medium text-slate-300 whitespace-nowrap">
-      <a href="#servicios" class="hover:text-gold-400 transition-colors">服务</a>
-      <a href="#propiedades" class="hover:text-gold-400 transition-colors">房源</a>
-      <a href="#mercados" class="hover:text-gold-400 transition-colors">市场</a>
-      <a href="blog-zh.html" class="hover:text-gold-400 transition-colors">洞察</a>
-      <a href="#autoridad" class="hover:text-gold-400 transition-colors">为何选择Klarock</a>
-      <a href="#metricas" class="hover:text-gold-400 transition-colors">业绩</a>
-      <a href="#contacto" class="hover:text-gold-400 transition-colors">联系我们</a>
-    </nav>
-    <div class="hidden lg:flex items-center gap-3 text-sm font-medium text-slate-400 mr-2 whitespace-nowrap shrink-0">
-      <a href="index.html" class="hover:text-gold-400 transition-colors">ES</a>
-      <span class="text-white/15">|</span>
-      <a href="index-en.html" class="hover:text-gold-400 transition-colors">EN</a>
-    </div>
-    <button id="menu-btn" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden flex items-center justify-center h-11 w-11 border border-gold-400/40 rounded-sm text-gold-400 bg-navy-950/60" aria-label="打开菜单">
-      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
-    </button>
+<body class="home">
+<a href="#contenido" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[70] focus:bg-white focus:px-4 focus:py-2">跳到正文</a>
+<div class="topbar"><div class="wrap"><span class="tagline">墨西哥工业与商业地产</span><nav><a href="tel:+526681894960">+52 668 189 4960</a><a href="index.html" lang="es">Español</a><a href="index-en.html" lang="en">English</a></nav></div></div>
+<header id="site-nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#"><img src="assets/images/logo.svg" alt="Klarock Corporate Real Estate" width="140" height="42"></a>
+    <nav class="nav-links"><a href="#propiedades">房源</a><a href="#servicios">服务</a><a href="#investigacion">市场研究</a><a href="#mercados">业务区域</a><a href="blog-zh.html">博客</a><a href="#contacto">联系我们</a></nav>
+    <a class="btn btn-solid nav-cta" href="#contacto">联系顾问</a>
+    <button type="button" id="menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="打开菜单"><svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg></button>
   </div>
-  <!-- Mobile menu -->
-  <div id="mobile-menu" class="hidden lg:hidden fixed top-20 inset-x-0 z-40 bg-navy-950 border-t border-white/10 px-6 py-8 space-y-1 max-h-[calc(100vh-5rem)] overflow-y-auto">
-    <a href="#servicios" class="block py-3 text-base font-medium text-white hover:text-gold-400 border-b border-white/5">服务</a>
-    <a href="#propiedades" class="block py-3 text-base font-medium text-white hover:text-gold-400 border-b border-white/5">房源</a>
-    <a href="#mercados" class="block py-3 text-base font-medium text-white hover:text-gold-400 border-b border-white/5">市场</a>
-    <a href="blog-zh.html" class="block py-3 text-base font-medium text-white hover:text-gold-400 border-b border-white/5">洞察</a>
-    <a href="#autoridad" class="block py-3 text-base font-medium text-white hover:text-gold-400 border-b border-white/5">为何选择Klarock</a>
-    <a href="#metricas" class="block py-3 text-base font-medium text-white hover:text-gold-400 border-b border-white/5">业绩</a>
-    <a href="#contacto" class="block py-3 text-base font-medium text-white hover:text-gold-400 border-b border-white/5">联系我们</a>
-    <div class="flex gap-4 py-3 text-base font-medium text-slate-400">
-      <a href="index.html" class="hover:text-gold-400">ES</a>
-      <a href="index-en.html" class="hover:text-gold-400">EN</a>
-    </div>
-  </div>
+  <div id="mobile-menu" hidden><a href="#propiedades">房源</a><a href="#servicios">服务</a><a href="#investigacion">市场研究</a><a href="#mercados">业务区域</a><a href="blog-zh.html">博客</a><a href="#contacto">联系我们</a><a href="tel:+526681894960">+52 668 189 4960</a></div>
 </header>
-
 <main id="contenido">
-
-<!-- ============ HERO ============ -->
-<section class="relative pt-40 pb-28 lg:pt-52 lg:pb-36 bg-grid hero-glow overflow-hidden">
-  <video data-hero muted loop playsinline preload="metadata" poster="assets/images/hero-poster.jpg" aria-hidden="true" class="absolute inset-y-0 right-0 w-full sm:w-2/3 lg:w-2/5 h-full object-cover opacity-60" onerror="this.remove()">
-    <source data-src="assets/video/hero-intro.mp4" type="video/mp4">
-  </video>
-  <div class="absolute inset-y-0 right-0 w-full sm:w-2/3 lg:w-2/5 bg-gradient-to-r from-navy-900 via-navy-900/40 to-transparent"></div>
-  <div class="absolute inset-0 bg-navy-900/30"></div>
-  <div class="max-w-7xl mx-auto px-6 lg:px-10 relative">
-    <p class="text-gold-400 text-xs font-semibold tracking-[0.25em] uppercase mb-6">
-      企业与工业地产 · 墨西哥
-    </p>
-    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl leading-[1.15] text-white max-w-4xl">
-      推动墨西哥商业与工业增长。
-    </h1>
-    <p class="mt-7 text-lg text-slate-300 max-w-2xl leading-relaxed">
-      Klarock 为在墨西哥运营和扩张的跨国企业管理企业地产组合，销售商业空间和大型厂房，并制定租赁与扩张战略。
-    </p>
-    <div class="mt-10 flex flex-col sm:flex-row gap-4">
-      <a href="#propiedades" class="inline-flex justify-center items-center gap-2 bg-gold-500 hover:bg-gold-400 text-navy-950 font-semibold px-7 py-4 rounded-sm transition-colors">
-        查看在售房源
-      </a>
-      <a href="#contacto" class="inline-flex justify-center items-center gap-2 border border-white/20 hover:border-gold-400 text-white font-medium px-7 py-4 rounded-sm transition-colors">
-        预约高管咨询
-      </a>
-    </div>
-
-    <!-- Trust metrics strip -->
-    <div class="mt-20 grid grid-cols-2 lg:grid-cols-4 gap-8 border-t border-white/10 pt-10">
-      <div>
-        <p class="font-serif text-3xl lg:text-4xl text-white">100,000<span class="text-gold-400">+ 平方米</span></p>
-        <p class="mt-1 text-xs uppercase tracking-wider text-slate-400">已销售与开发</p>
+<section class="hero">
+  <div class="hero-media"><img src="assets/images/web/nave-cienega-de-flores-aerial-4-1280.webp" srcset="assets/images/web/nave-cienega-de-flores-aerial-4-900.webp 900w, assets/images/web/nave-cienega-de-flores-aerial-4-1280.webp 1280w" sizes="100vw" width="1280" height="720" alt="新莱昂州 Ciénega de Flores 工业厂房鸟瞰图" fetchpriority="high"></div>
+  <div class="wrap">
+    <h1>墨西哥工业厂房、土地与商业地产租售</h1>
+    <p class="hero-sub">在我们的房源中搜索，或告诉我们您的需求，我们与您一起寻找。</p>
+    <form id="hero-search" class="search" role="search" action="#propiedades">
+      <div class="search-ops"><label><input type="radio" name="op" value="" checked><span>全部</span></label><label><input type="radio" name="op" value="renta"><span>出租</span></label><label><input type="radio" name="op" value="venta"><span>出售</span></label></div>
+      <div class="search-fields">
+        <div class="field"><label for="h-type">房产类型</label><select id="h-type" name="clase"><option value="">全部类型</option><option value="nave">工业厂房</option><option value="terreno">土地</option><option value="comercial">商业资产</option></select></div>
+        <div class="field"><label for="h-state">州</label><select id="h-state" name="edo"><option value="">全部州</option><option value="nl">新莱昂州</option><option value="mex">墨西哥州</option><option value="son">索诺拉州</option><option value="sin">锡那罗亚州</option><option value="jal">哈利斯科州</option><option value="bc">下加利福尼亚州</option></select></div>
+        <div class="field"><label for="h-area">面积</label><select id="h-area" name="m2"><option value="">不限面积</option><option value="a1">1,000 平方米以下</option><option value="a2">1,000 至 5,000 平方米</option><option value="a3">5,000 至 20,000 平方米</option><option value="a4">20,000 平方米以上</option></select></div>
+        <button type="submit" class="btn btn-solid">搜索</button>
       </div>
-      <div>
-        <p class="font-serif text-3xl lg:text-4xl text-white">20<span class="text-gold-400">+</span></p>
-        <p class="mt-1 text-xs uppercase tracking-wider text-slate-400">机构客户</p>
-      </div>
-      <div>
-        <p class="font-serif text-3xl lg:text-4xl text-white">5</p>
-        <p class="mt-1 text-xs uppercase tracking-wider text-slate-400">活跃工业走廊</p>
-      </div>
-      <div>
-        <p class="font-serif text-3xl lg:text-4xl text-white">$12M<span class="text-gold-400"> 美元</span></p>
-        <p class="mt-1 text-xs uppercase tracking-wider text-slate-400">已完成交易额</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ LOGOS DE CLIENTES ============ -->
-<section id="clientes" class="py-16 border-t border-white/5">
-  <div class="max-w-7xl mx-auto px-6 lg:px-10">
-    <p class="text-center text-xs font-semibold tracking-[0.25em] uppercase text-slate-400 mb-10">
-      与 Klarock 合作过的企业
-    </p>
-    <div class="grid grid-cols-3 sm:grid-cols-6 gap-8 items-center max-w-4xl mx-auto">
-      <div class="flex items-center justify-center h-14">
-        <span class="text-slate-400 text-sm font-semibold tracking-wide">COMEX</span>
-      </div>
-      <div class="flex items-center justify-center h-14">
-        <span class="text-slate-400 text-sm font-semibold tracking-wide">KFC</span>
-      </div>
-      <div class="flex items-center justify-center h-14">
-        <span class="text-slate-400 text-sm font-semibold tracking-wide">GRUMA</span>
-      </div>
-      <div class="flex items-center justify-center h-14">
-        <span class="text-slate-400 text-sm font-semibold tracking-wide">PAQUETEXPRESS</span>
-      </div>
-      <div class="flex items-center justify-center h-14">
-        <span class="text-slate-400 text-sm font-semibold tracking-wide">PKT1</span>
-      </div>
-      <div class="flex items-center justify-center h-14">
-        <span class="text-slate-400 text-sm font-semibold tracking-wide">MERCADOLIBRE</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ AUTORIDAD / PROPUESTA DE VALOR ============ -->
-<section id="propiedades" class="py-24 lg:py-32 bg-navy-950 border-t border-white/5">
-  <div class="max-w-7xl mx-auto px-6 lg:px-10">
-    <div class="max-w-2xl mb-10">
-      <p class="text-gold-400 text-xs font-semibold tracking-[0.25em] uppercase mb-4">房源组合</p>
-      <h2 class="font-serif text-3xl lg:text-4xl text-white leading-tight">可选房源</h2>
-      <p class="mt-5 text-slate-300 leading-relaxed">我们目前为机构客户管理的工业、商业与企业资产组合。</p>
-    </div>
-
-    <!-- 覆盖地图 -->
-    <div class="grid lg:grid-cols-5 gap-8 mb-16 items-stretch">
-      <div class="lg:col-span-2 border border-white/10 rounded-sm p-8 flex flex-col justify-center bg-navy-900">
-        <h3 class="font-serif text-2xl text-white mb-3">全国布局</h3>
-        <p class="text-slate-300 text-sm leading-relaxed mb-6">我们的在管房源分布在墨西哥最具战略意义的走廊——从美墨边境到太平洋沿岸。</p>
-        <a href="#propiedades-grid" class="inline-flex items-center gap-1 text-sm text-gold-400 hover:text-gold-300 font-medium">查看全部房源 ↓</a>
-      </div>
-      <div class="lg:col-span-3">
-        <div id="properties-map" class="h-80 lg:h-full min-h-[360px] rounded-sm overflow-hidden border border-white/10"></div>
-      </div>
-    </div>
-
-    <!-- 筛选器 -->
-    <div class="space-y-4 mb-12">
-      <div id="filtro-tipo" class="flex flex-wrap gap-2"></div>
-      <div id="filtro-corredor" class="flex flex-wrap gap-2"></div>
-    </div>
-
-    <p id="propiedades-count" class="text-sm text-slate-400 mb-6"></p>
-
-    <div id="propiedades-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
-
-    <p id="propiedades-empty" class="hidden text-center text-slate-400 py-16 border border-dashed border-white/10 rounded-sm">
-      没有符合该筛选条件的房源。
-    </p>
-
-    <div class="mt-16 text-center border-t border-white/10 pt-12">
-      <p class="text-slate-300 mb-5">没有找到您需要的房源？我们还有更多场外房源资源。</p>
-      <a href="#contacto" class="inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-400 text-navy-950 font-semibold px-7 py-4 rounded-sm transition-colors">
-        索取完整房源组合
-      </a>
-    </div>
-  </div>
-</section>
-
-<section id="autoridad" class="py-24 lg:py-32 border-t border-white/5">
-  <div class="max-w-7xl mx-auto px-6 lg:px-10">
-    <div class="max-w-2xl mb-16">
-      <p class="text-gold-400 text-xs font-semibold tracking-[0.25em] uppercase mb-4">为何选择Klarock</p>
-      <h2 class="font-serif text-3xl lg:text-4xl text-white leading-tight">
-        跨国企业进入墨西哥的门户
-      </h2>
-    </div>
-
-    <div class="max-w-3xl">
-      <span aria-hidden="true" class="font-serif text-6xl text-gold-400/40 leading-none">&ldquo;</span>
-      <p class="font-serif text-xl lg:text-2xl text-white leading-relaxed -mt-6">
-        我们相信，管理这种规模的工业与商业资产，需要的不仅仅是完成交易。因此每一个委托都建立在全面尽职调查和稳健投资架构之上——当一笔操作涉及九位数金额时，法律保障没有商量的余地。
-      </p>
-      <p class="mt-6 text-slate-300 leading-relaxed">
-        也正因如此，我们维护着一个开发商与基金的合作网络，让我们能接触到从未进入公开市场的资产——真正能左右局面的房源，几乎从不会出现在公开平台上。同样也正因如此，我们深知轻工业、重工业与物流对场地要求的不同之处——判断失误，代价就是数月的运营停滞。
-      </p>
-      <p class="mt-6 text-slate-300 leading-relaxed">
-        归根结底，这一切都指向一个理念：从选址到资产运营管理，由同一支团队对最终结果负责。我们不会把责任拆分给不同的供应商——从头到尾，都由我们承担。
-      </p>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 我们的工作方式 ============ -->
-<section class="py-24 lg:py-32 bg-navy-950 border-t border-white/5">
-  <div class="max-w-7xl mx-auto px-6 lg:px-10">
-    <div class="max-w-2xl mb-16">
-      <p class="text-gold-400 text-xs font-semibold tracking-[0.25em] uppercase mb-4">我们的工作方式</p>
-      <h2 class="font-serif text-3xl lg:text-4xl text-white leading-tight">
-        从第一次沟通到运营正式启动
-      </h2>
-    </div>
-    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-      <div>
-        <span class="text-gold-400 font-serif text-3xl">01</span>
-        <h3 class="text-white font-semibold text-lg mt-4 mb-2">诊断</h3>
-        <p class="text-sm text-slate-400 leading-relaxed">在提出任何方案之前，我们会先了解您的业务、时间安排与限制条件。每一份需求都由合伙人董事亲自审核。</p>
-      </div>
-      <div>
-        <span class="text-gold-400 font-serif text-3xl">02</span>
-        <h3 class="text-white font-semibold text-lg mt-4 mb-2">策略</h3>
-        <p class="text-sm text-slate-400 leading-relaxed">根据您业务的真实需求，设计路径：资产管理、销售，或选址顾问——也可能是三者的组合。</p>
-      </div>
-      <div>
-        <span class="text-gold-400 font-serif text-3xl">03</span>
-        <h3 class="text-white font-semibold text-lg mt-4 mb-2">执行</h3>
-        <p class="text-sm text-slate-400 leading-relaxed">由同一支团队从头到尾执行，不会在各个阶段之间把您的业务转手给不同的供应商。</p>
-      </div>
-      <div>
-        <span class="text-gold-400 font-serif text-3xl">04</span>
-        <h3 class="text-white font-semibold text-lg mt-4 mb-2">持续管理</h3>
-        <p class="text-sm text-slate-400 leading-relaxed">合作关系不会在交易完成后结束。只要资产仍在运营，我们就持续进行管理、报告与优化。</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ SERVICIOS (3 PILARES) ============ -->
-<section id="servicios" class="py-24 lg:py-32 bg-navy-950 border-t border-white/5">
-  <div class="max-w-7xl mx-auto px-6 lg:px-10">
-    <div class="max-w-2xl mb-16">
-      <p class="text-gold-400 text-xs font-semibold tracking-[0.25em] uppercase mb-4">服务</p>
-      <h2 class="font-serif text-3xl lg:text-4xl text-white leading-tight">
-        三大业务，同一执行标准
-      </h2>
-      <p class="mt-4 text-sm text-slate-400">服务领域：<span class="text-slate-300">工业 · 写字楼 · 零售 · 综合用途 · 土地</span></p>
-    </div>
-
-    <div class="grid lg:grid-cols-3 gap-px bg-white/10">
-      <!-- Pilar 1 -->
-      <div class="bg-navy-950 p-9 flex flex-col">
-        <span class="text-gold-400 font-serif text-3xl mb-6">01</span>
-        <h3 class="text-white text-xl font-semibold mb-3">企业资产组合管理</h3>
-        <p class="text-slate-400 text-sm leading-relaxed mb-6">为墨西哥规模最大的企业提供一站式工业与企业资产组合管理服务。</p>
-        <ul class="space-y-3 text-sm text-slate-300 mt-auto">
-          <li class="flex gap-3"><span class="text-gold-400">—</span>全国性多站点资产组合管理</li>
-          <li class="flex gap-3"><span class="text-gold-400">—</span>机构级财务与运营报告</li>
-          <li class="flex gap-3"><span class="text-gold-400">—</span>成本与服务合同优化</li>
-          <li class="flex gap-3"><span class="text-gold-400">—</span>法规、环保与安全合规管理</li>
-        </ul>
-        <a href="servicio-administracion-portafolios-zh.html" class="mt-6 inline-flex items-center gap-1 text-sm text-gold-400 hover:text-gold-300 font-medium">了解更多 →</a>
-      </div>
-      <!-- Pilar 2 -->
-      <div class="bg-navy-950 p-9 flex flex-col">
-        <span class="text-gold-400 font-serif text-3xl mb-6">02</span>
-        <h3 class="text-white text-xl font-semibold mb-3">大型地产销售与招商</h3>
-        <p class="text-slate-400 text-sm leading-relaxed mb-6">工业厂房、商业资产及甲级写字楼，以大型交易所需的专业水准操作。</p>
-        <ul class="space-y-3 text-sm text-slate-300 mt-auto">
-          <li class="flex gap-3"><span class="text-gold-400">—</span>大型工业厂房与物流园区</li>
-          <li class="flex gap-3"><span class="text-gold-400">—</span>战略工业走廊土地</li>
-          <li class="flex gap-3"><span class="text-gold-400">—</span>商业资产：商场、零售及综合用途开发项目</li>
-          <li class="flex gap-3"><span class="text-gold-400">—</span>甲级企业写字楼</li>
-          <li class="flex gap-3"><span class="text-gold-400">—</span>售后回租及投资架构设计</li>
-          <li class="flex gap-3"><span class="text-gold-400">—</span>按客户需求定制开发项目（build to suit）</li>
-        </ul>
-        <a href="servicio-venta-inmuebles-zh.html" class="mt-6 inline-flex items-center gap-1 text-sm text-gold-400 hover:text-gold-300 font-medium">了解更多 →</a>
-      </div>
-      <!-- Pilar 3 -->
-      <div class="bg-navy-950 p-9 flex flex-col">
-        <span class="text-gold-400 font-serif text-3xl mb-6">03</span>
-        <h3 class="text-white text-xl font-semibold mb-3">选址与扩张顾问</h3>
-        <p class="text-slate-400 text-sm leading-relaxed mb-6">我们陪伴全球企业从决定落户墨西哥，直至其运营场地全面投产。</p>
-        <ul class="space-y-3 text-sm text-slate-300 mt-auto">
-          <li class="flex gap-3"><span class="text-gold-400">—</span>选址评估与对比分析</li>
-          <li class="flex gap-3"><span class="text-gold-400">—</span>可行性鉴定与预评估：土地用途、市政设施可行性及法规</li>
-          <li class="flex gap-3"><span class="text-gold-400">—</span>法规审批与适用合规指导</li>
-          <li class="flex gap-3"><span class="text-gold-400">—</span>州政府协调与优惠政策申请</li>
-          <li class="flex gap-3"><span class="text-gold-400">—</span>业务扩张与运营规模化管理</li>
-        </ul>
-        <a href="servicio-asesoria-industrial-zh.html" class="mt-6 inline-flex items-center gap-1 text-sm text-gold-400 hover:text-gold-300 font-medium">了解更多 →</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ PROPIEDADES / LISTING ============ -->
-<!-- ============ MERCADOS / CORREDORES ============ -->
-<section id="mercados" class="py-24 lg:py-32 border-t border-white/5">
-  <div class="max-w-7xl mx-auto px-6 lg:px-10">
-    <div class="max-w-2xl mb-16">
-      <p class="text-gold-400 text-xs font-semibold tracking-[0.25em] uppercase mb-4">市场</p>
-      <h2 class="font-serif text-3xl lg:text-4xl text-white leading-tight">
-        布局引领墨西哥发展的走廊
-      </h2>
-      <p class="mt-5 text-slate-300 leading-relaxed">
-        从边境到巴希奥地区，我们深知每个区域对世界级商业或工业运营的独特要求。
-      </p>
-    </div>
-
-    <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-6">
-      <div class="border border-white/10 rounded-sm p-7 card-hover">
-        <p class="text-xs uppercase tracking-widest text-gold-400 mb-3">走廊</p>
-        <h3 class="text-white font-semibold text-lg mb-2">边境走廊</h3>
-        <p class="text-sm text-slate-400 leading-relaxed mb-4">Tijuana · Juárez · Reynosa · Nuevo Laredo</p>
-        <p class="text-sm text-slate-400 leading-relaxed">出口制造、近岸外包及IMMEX保税业务，直接对接美国市场。</p>
-      </div>
-      <div class="border border-white/10 rounded-sm p-7 card-hover">
-        <p class="text-xs uppercase tracking-widest text-gold-400 mb-3">走廊</p>
-        <h3 class="text-white font-semibold text-lg mb-2">北部走廊</h3>
-        <p class="text-sm text-slate-400 leading-relaxed mb-4">Monterrey · Saltillo · Chihuahua</p>
-        <p class="text-sm text-slate-400 leading-relaxed">重工业制造、汽车产业及成熟的工业集群，配备一流基础设施。</p>
-      </div>
-      <div class="border border-white/10 rounded-sm p-7 card-hover">
-        <p class="text-xs uppercase tracking-widest text-gold-400 mb-3">走廊</p>
-        <h3 class="text-white font-semibold text-lg mb-2">巴希奥走廊</h3>
-        <p class="text-sm text-slate-400 leading-relaxed mb-4">Querétaro · Guanajuato · San Luis Potosí · Aguascalientes</p>
-        <p class="text-sm text-slate-400 leading-relaxed">汽车、航空航天及先进制造业，拥有全国最优质的技术劳动力。</p>
-      </div>
-      <div class="border border-white/10 rounded-sm p-7 card-hover">
-        <p class="text-xs uppercase tracking-widest text-gold-400 mb-3">走廊</p>
-        <h3 class="text-white font-semibold text-lg mb-2">中部走廊</h3>
-        <p class="text-sm text-slate-400 leading-relaxed mb-4">CDMX · Estado de México · Puebla</p>
-        <p class="text-sm text-slate-400 leading-relaxed">面向内需市场的配送、末端物流及企业总部选址。</p>
-      </div>
-      <div class="border border-white/10 rounded-sm p-7 card-hover">
-        <p class="text-xs uppercase tracking-widest text-gold-400 mb-3">走廊</p>
-        <h3 class="text-white font-semibold text-lg mb-2">太平洋走廊</h3>
-        <p class="text-sm text-slate-400 leading-relaxed mb-4">Guadalajara · Hermosillo · Culiacán · Mazatlán · Los Mochis · Manzanillo · Colima · Lázaro Cárdenas (Michoacán) · La Paz · Los Cabos</p>
-        <p class="text-sm text-slate-400 leading-relaxed">从索诺拉到南下加利福尼亚州，覆盖整个太平洋沿岸的先进制造、科技、农业及港口物流产业。</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ MÉTRICAS / CREDIBILIDAD ============ -->
-<section id="metricas" class="py-24 lg:py-32 bg-navy-950 border-t border-white/5">
-  <div class="max-w-7xl mx-auto px-6 lg:px-10">
-    <div class="grid lg:grid-cols-2 gap-16 items-center">
-      <div>
-        <p class="text-gold-400 text-xs font-semibold tracking-[0.25em] uppercase mb-4">业绩</p>
-        <h2 class="font-serif text-3xl lg:text-4xl text-white leading-tight mb-6">
-          十余年深耕墨西哥企业地产
-        </h2>
-        <p class="text-slate-300 leading-relaxed">
-          我们管理的每一平方米、促成的每一笔交易，都由一支曾在投资方、开发商和政府三方均有实战经验的团队保驾护航——为客户带来更快、更稳妥的决策优势。
-        </p>
-      </div>
-      <div class="border border-white/10 rounded-sm p-10 lg:p-12 flex flex-col items-start justify-center">
-        <p class="font-serif text-6xl lg:text-7xl text-white leading-none">12<span class="text-gold-400">+</span></p>
-        <p class="mt-4 text-sm uppercase tracking-wider text-slate-400">年深耕墨西哥企业地产</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ FORMULARIO DE CONTACTO ============ -->
-<section id="contacto" class="py-24 lg:py-32 border-t border-white/5">
-  <div class="max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-2 gap-16">
-    <div>
-      <p class="text-gold-400 text-xs font-semibold tracking-[0.25em] uppercase mb-4">联系我们</p>
-      <h2 class="font-serif text-3xl lg:text-4xl text-white leading-tight mb-6">
-        联系合伙人董事
-      </h2>
-      <p class="text-slate-300 leading-relaxed mb-8">
-        请告诉我们您的业务需求。Klarock合伙人董事将审核您的请求，并在24个工作小时内与您联系。
-      </p>
-      <ul class="space-y-4 text-sm text-slate-300">
-        <li class="flex gap-3 items-start"><span class="text-gold-400 mt-0.5">✓</span>由合伙人亲自回复，而非呼叫中心</li>
-        <li class="flex gap-3 items-start"><span class="text-gold-400 mt-0.5">✓</span>您的业务与数据信息将被严格保密</li>
-        <li class="flex gap-3 items-start"><span class="text-gold-400 mt-0.5">✓</span>免费初步评估</li>
-      </ul>
-    </div>
-
-    <form id="contact-form" class="bg-navy-950 border border-white/10 rounded-sm p-8 space-y-5">
-      <input type="hidden" name="_subject" value="来自 klarock.mx 的新咨询">
-      <input type="hidden" id="field-property-id" name="property_id" value="">
-      <input type="hidden" id="field-property-name" name="property_name" value="">
-      <input type="hidden" id="field-property-url" name="property_url" value="">
-      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
-      <div class="grid sm:grid-cols-2 gap-5">
-        <div>
-          <label for="f-nombre" class="block text-xs uppercase tracking-wider text-slate-400 mb-2">姓名</label>
-          <input type="text" name="nombre" id="f-nombre" autocomplete="name" required class="w-full bg-navy-900 border border-white/10 rounded-sm px-4 py-3 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-gold-400" placeholder="姓名">
-        </div>
-        <div>
-          <label for="f-cargo" class="block text-xs uppercase tracking-wider text-slate-400 mb-2">职位</label>
-          <input type="text" name="cargo" id="f-cargo" autocomplete="organization-title" class="w-full bg-navy-900 border border-white/10 rounded-sm px-4 py-3 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-gold-400" placeholder="例如：拓展总监">
-        </div>
-      </div>
-      <div>
-        <label for="f-empresa" class="block text-xs uppercase tracking-wider text-slate-400 mb-2">公司名称</label>
-        <input type="text" name="empresa" id="f-empresa" autocomplete="organization" required class="w-full bg-navy-900 border border-white/10 rounded-sm px-4 py-3 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-gold-400" placeholder="公司名称">
-      </div>
-      <div class="grid sm:grid-cols-2 gap-5">
-        <div>
-          <label for="f-correo" class="block text-xs uppercase tracking-wider text-slate-400 mb-2">企业邮箱</label>
-          <input type="email" name="correo" id="f-correo" autocomplete="email" required class="w-full bg-navy-900 border border-white/10 rounded-sm px-4 py-3 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-gold-400" placeholder="name@company.com">
-        </div>
-        <div>
-          <label for="f-telefono" class="block text-xs uppercase tracking-wider text-slate-400 mb-2">电话</label>
-          <input type="tel" name="telefono" id="f-telefono" autocomplete="tel" class="w-full bg-navy-900 border border-white/10 rounded-sm px-4 py-3 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-gold-400" placeholder="+52 ...">
-        </div>
-      </div>
-      <div>
-        <label for="f-necesidad" class="block text-xs uppercase tracking-wider text-slate-400 mb-2">需求类型</label>
-        <select name="necesidad" id="f-necesidad" required class="w-full bg-navy-900 border border-white/10 rounded-sm px-4 py-3 text-sm text-white focus:outline-none focus:border-gold-400">
-          <option value="">请选择…</option>
-          <option>资产组合管理</option>
-          <option>地产买卖</option>
-          <option>选址与扩张顾问</option>
-          <option>其他</option>
-        </select>
-      </div>
-      <div>
-        <label for="f-mensaje" class="block text-xs uppercase tracking-wider text-slate-400 mb-2">项目详情</label>
-        <textarea name="mensaje" id="f-mensaje" rows="4" class="w-full bg-navy-900 border border-white/10 rounded-sm px-4 py-3 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-gold-400" placeholder="请简要描述您的业务或需求…"></textarea>
-      </div>
-      <label class="flex items-start gap-3 text-xs text-slate-300 leading-relaxed cursor-pointer"><input type="checkbox" name="comunicaciones" value="Sí" class="mt-0.5 h-4 w-4 shrink-0 accent-[#c19a3f]"><span>我希望接收 Klarock 的市场分析和房源动态（可选）。</span></label>
-      <button id="contact-submit" type="submit" class="w-full bg-gold-500 hover:bg-gold-400 text-navy-950 font-semibold px-7 py-4 rounded-sm transition-colors">
-        联系合伙人董事
-      </button>
-      <p id="contact-error" role="alert" class="hidden text-xs text-red-400 text-center">提交时出现问题，请稍后重试。</p>
-      <p class="text-xs text-slate-400 text-center">您的信息将被严格保密。您的数据将由 Oscar Arturo Kuroda Larrinaga（Klarock Corporate Real Estate）处理，用于受理并跟进您的咨询。请参阅完整的<a href="aviso-privacidad-en.html" class="underline hover:text-gold-400">隐私声明</a>（英文），您也可在其中行使 ARCO 权利。</p>
     </form>
-    <div id="contact-success" role="status" class="hidden bg-navy-950 border border-gold-400/40 rounded-sm p-8 text-center">
-      <p class="text-gold-400 text-2xl mb-3">✓</p>
-      <h3 class="text-white text-xl font-semibold mb-2">请求已发送</h3>
-      <p class="text-slate-300 text-sm">感谢您。Klarock合伙人董事将审核您的请求，并在24个工作小时内与您联系。</p>
-    </div>
+    <div class="hero-foot"><nav aria-label="按城市："><span>按城市：</span><a href="#propiedades" data-city="nl">Monterrey</a><a href="#propiedades" data-city="jal">Guadalajara</a><a href="#propiedades" data-city="mex">Lerma</a><a href="#propiedades" data-city="son">San Luis Río Colorado</a><a href="#propiedades" data-city="sin">Culiacán</a><a href="#propiedades" data-city="bc">Tijuana</a></nav><span>图片：新莱昂州 Ciénega de Flores</span></div>
   </div>
 </section>
-
-<!-- ============ FOOTER ============ -->
-</main>
-
-<footer class="bg-navy-950 border-t border-white/10 pt-20 pb-8">
-  <div class="max-w-7xl mx-auto px-6 lg:px-10">
-    <div class="grid lg:grid-cols-4 gap-12 pb-16 border-b border-white/10">
-      <div class="lg:col-span-2">
-        <img src="assets/images/logo.svg" alt="Klarock Corporate Real Estate" class="h-11 w-auto mb-5" onerror="this.style.display='none'">
-        <p class="text-sm text-slate-400 leading-relaxed max-w-sm">
-          为塑造墨西哥经济未来的企业提供工业与商业地产服务。
-        </p>
-      </div>
-      <div>
-        <h4 class="text-white text-sm font-semibold mb-4">服务</h4>
-        <ul class="space-y-3 text-sm text-slate-400">
-          <li><a href="#servicios" class="hover:text-gold-400">资产组合管理</a></li>
-          <li><a href="#servicios" class="hover:text-gold-400">大型地产销售</a></li>
-          <li><a href="#servicios" class="hover:text-gold-400">工业顾问</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4 class="text-white text-sm font-semibold mb-4">公司</h4>
-        <ul class="space-y-3 text-sm text-slate-400">
-          <li><a href="#autoridad" class="hover:text-gold-400">为何选择Klarock</a></li>
-          <li><a href="#mercados" class="hover:text-gold-400">市场</a></li>
-          <li><a href="#contacto" class="hover:text-gold-400">联系我们</a></li>
-          <li><a href="https://www.linkedin.com/company/grgrealty" target="_blank" rel="noopener noreferrer me" class="hover:text-gold-400">LinkedIn</a></li>
-          <li><a href="https://www.youtube.com/@Klarockmedia" target="_blank" rel="noopener noreferrer me" class="hover:text-gold-400">YouTube</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-400">
-      <p>© 2026 Klarock Corporate Real Estate. 保留所有权利。</p>
-      <div class="flex gap-6">
-        <a href="aviso-privacidad-en.html" class="hover:text-gold-400">隐私声明</a>
-        <a href="terminos-y-condiciones-en.html" class="hover:text-gold-400">条款与条件</a>
-      </div>
-    </div>
+<section class="figures"><div class="wrap"><dl><div><dt>12 年以上</dt><dd>企业地产经验</dd></div><div><dt>100,000+ 平方米</dt><dd>已销售与开发</dd></div><div><dt>20+</dt><dd>机构客户</dd></div><div><dt>1,200 万美元</dt><dd>已完成交易额</dd></div></dl></div></section>
+<section id="propiedades" class="sec band"><div class="wrap">
+  <div class="sec-head"><div><h2>可选房源</h2><p>我们目前代理的房源。如果没有看到您需要的，请直接询问：部分房源不公开发布。</p></div></div>
+  <div class="filters">
+    <div class="seg" role="group"><button type="button" data-op="" aria-pressed="true">全部</button><button type="button" data-op="renta" aria-pressed="false">出租</button><button type="button" data-op="venta" aria-pressed="false">出售</button></div>
+    <div class="field"><label for="f-type">房产类型</label><select id="f-type" data-filter="type"><option value="">全部类型</option><option value="nave">工业厂房</option><option value="terreno">土地</option><option value="comercial">商业资产</option></select></div>
+    <div class="field"><label for="f-state">州</label><select id="f-state" data-filter="state"><option value="">全部州</option><option value="nl">新莱昂州</option><option value="mex">墨西哥州</option><option value="son">索诺拉州</option><option value="sin">锡那罗亚州</option><option value="jal">哈利斯科州</option><option value="bc">下加利福尼亚州</option></select></div>
+    <div class="field"><label for="f-area">面积</label><select id="f-area" data-filter="area"><option value="">不限面积</option><option value="a1">1,000 平方米以下</option><option value="a2">1,000 至 5,000 平方米</option><option value="a3">5,000 至 20,000 平方米</option><option value="a4">20,000 平方米以上</option></select></div>
+    <div class="field"><label for="f-sort">排序</label><select id="f-sort" data-filter="sort"><option value="rank">推荐</option><option value="big">面积从大到小</option><option value="small">面积从小到大</option></select></div>
   </div>
-</footer>
-
-<script>
-  // Hero: el video solo se descarga en pantallas amplias, sin ahorro de datos y sin "reducir movimiento"; en celular queda la imagen de portada
-  (function () {
-    var v = document.querySelector('video[data-hero]');
-    if (!v) return;
-    var s = v.querySelector('source[data-src]');
-    if (!s) return;
-    var save = navigator.connection && navigator.connection.saveData;
-    var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var wide = window.matchMedia('(min-width: 768px)').matches;
-    if (!wide || save || calm) return;
-    s.src = s.getAttribute('data-src');
-    v.load();
-    var p = v.play(); if (p && p.catch) p.catch(function () {});
-  })();
-</script>
+  <div class="results-bar"><p id="propiedades-count" aria-live="polite"></p><div class="tools"><button type="button" id="filtros-limpiar">清除筛选</button><button type="button" id="ver-mapa" aria-pressed="false">查看地图</button></div></div>
+  <div class="explorer">
+    <div><div id="propiedades-grid"></div><p id="propiedades-empty" hidden>没有符合该组合的公开房源。 <a class="lnk" href="#contacto">告诉我们您的需求</a></p></div>
+    <div class="map-col"><div id="properties-map" role="region" aria-label="房源地图"></div></div>
+  </div>
+</div></section>
+<section id="servicios" class="sec"><div class="wrap"><div class="sec-head"><div><h2>服务</h2><p>从寻找房源到物业管理，由同一支团队负责。</p></div></div><div class="tiles"><article class="tile"><img src="assets/images/web/edificio1-san-luis-rio-colorado-exterior-1-900.webp" srcset="assets/images/web/edificio1-san-luis-rio-colorado-exterior-1-640.webp 640w, assets/images/web/edificio1-san-luis-rio-colorado-exterior-1-900.webp 900w" sizes="(min-width:640px) 31vw, 92vw" alt="San Luis Río Colorado 的工业厂房" loading="lazy" decoding="async"><div><h3>销售与租赁</h3><p>厂房与物流园区、土地、商场和写字楼。售后回租与定制开发。</p><a class="more" href="servicio-venta-inmuebles-zh.html">我们如何销售与出租</a></div></article><article class="tile"><img src="assets/images/web/terreno-38-hectareas-tijuana-rosarito-aerial-poligono-900.webp" srcset="assets/images/web/terreno-38-hectareas-tijuana-rosarito-aerial-poligono-640.webp 640w, assets/images/web/terreno-38-hectareas-tijuana-rosarito-aerial-poligono-900.webp 900w" sizes="(min-width:640px) 31vw, 92vw" alt="蒂华纳一块 38 公顷土地的范围" loading="lazy" decoding="async"><div><h3>选址与扩张</h3><p>在您签约之前，我们比较候选地点，核查土地用途、市政配套和审批许可。</p><a class="more" href="servicio-asesoria-industrial-zh.html">我们如何选址</a></div></article><article class="tile"><img src="assets/images/web/nogales-san-ramon-nave-12-exterior-900.webp" srcset="assets/images/web/nogales-san-ramon-nave-12-exterior-640.webp 640w, assets/images/web/nogales-san-ramon-nave-12-exterior-900.webp 900w" sizes="(min-width:640px) 31vw, 92vw" alt="诺加莱斯 San Ramón 工业园厂房" loading="lazy" decoding="async"><div><h3>资产组合管理</h3><p>财务与运营报告、服务合同、成本控制和合规管理。</p><a class="more" href="servicio-administracion-portafolios-zh.html">服务内容</a></div></article></div></div></section>
+<section id="investigacion" class="sec band"><div class="wrap">
+  <div class="sec-head"><div><h2>市场研究</h2><p>我们发布的墨西哥市场数据（附来源）与分析。</p></div><a class="more" href="blog-zh.html">全部文章</a></div>
+  <div class="">
+    <article class="report"><h3>墨西哥全国房地产市场，2026 年 11 月</h3><dl><div><dt>5.5% – 6.28%</dt><dd>全国工业空置率，2026 年第三季度（两个来源）</dd></div><div><dt>130 万平方米</dt><dd>工业总吸纳量，2026 年第三季度</dd></div><div><dt>+7.31%</dt><dd>住房价格同比，2026 年第二季度</dd></div></dl><a class="btn btn-gold" href="reporte-mercado-inmobiliario-nacional-noviembre-2026.html">打开互动报告（西班牙语）</a></article>
+    
+  </div>
+</div></section>
+<section id="como-trabajamos" class="sec"><div class="wrap">
+  <div class="split"><div class="prose"><h2>我们的工作方式</h2><p>在提出方案之前，我们先了解您要做什么、何时投产、有哪些限制。轻工业厂房与重工业或物流厂房的要求并不相同。</p><p>在您投入资金之前，我们对房产文件做尽职调查。我们曾分别站在投资方、开发商和政府一侧工作。</p><p>同一支团队从头到尾负责交易；如有需要，继续管理该物业。</p></div>
+  <figure><img src="assets/images/web/cardenal-culiacan-aerial-1-1400.webp" srcset="assets/images/web/cardenal-culiacan-aerial-1-640.webp 640w, assets/images/web/cardenal-culiacan-aerial-1-1400.webp 1400w" sizes="(min-width:960px) 46vw, 92vw" alt="库利亚坎 El Cardenal 厂房鸟瞰图" loading="lazy" decoding="async"><figcaption>锡那罗亚州库利亚坎 El Cardenal 厂房。</figcaption></figure></div>
+  <p class="clients">合作过的企业：<strong>Comex、KFC、Gruma、Paquetexpress、PKT1、Mercado Libre</strong>。</p>
+</div></section>
+<section id="mercados" class="sec band"><div class="wrap"><div class="sec-head"><h2>业务区域</h2></div><div class="tbl-scroll"><table class="markets" style="min-width:640px"><thead><tr><th scope='col'>区域</th><th scope='col'>城市</th><th scope='col'>常见业务</th></tr></thead><tbody><tr><th scope='row'>边境走廊</th><td>Tijuana、Juárez、Reynosa、Nuevo Laredo</td><td>出口制造、近岸外包与 IMMEX 业务。</td></tr><tr><th scope='row'>北部走廊</th><td>Monterrey、Saltillo、Chihuahua</td><td>重工业、汽车产业与成熟产业集群。</td></tr><tr><th scope='row'>巴希奥走廊</th><td>Querétaro、Guanajuato、San Luis Potosí、Aguascalientes</td><td>汽车、航空航天与先进制造。</td></tr><tr><th scope='row'>中部走廊</th><td>墨西哥城、墨西哥州、Puebla</td><td>配送、末端物流与企业总部。</td></tr><tr><th scope='row'>太平洋走廊</th><td>Guadalajara、Hermosillo、Culiacán、Mazatlán、Los Mochis、Manzanillo、Colima、Lázaro Cárdenas、La Paz、Los Cabos</td><td>科技、农工业与港口物流。</td></tr></tbody></table></div></div></section>
+<section id="contacto" class="contact"><div class="wrap grid">
+  <div><h2>告诉我们您在找什么</h2><p class="lead">Klarock 合伙人会阅读您的留言，并在 24 个工作小时内与您联系。初步评估免费，您提供的信息予以保密。</p><a class="tel" href="tel:+526681894960">+52 668 189 4960</a><a class="wa" href="https://wa.me/526681894960" target="_blank" rel="noopener noreferrer">通过 WhatsApp 联系我们</a></div>
+  <div class="card-form">
+    <form id="contact-form" class="form">
+      <input type="hidden" name="_subject" value="来自 klarock.mx 的新咨询">
+<input type="hidden" id="field-property-id" name="property_id" value="">
+<input type="hidden" id="field-property-name" name="property_name" value="">
+<input type="hidden" id="field-property-url" name="property_url" value="">
+<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+      <div class="two"><div><label class="f" for="f-nombre">姓名</label><input type="text" name="nombre" id="f-nombre" autocomplete="name" required></div><div><label class="f" for="f-empresa">公司</label><input type="text" name="empresa" id="f-empresa" autocomplete="organization" required></div></div>
+      <div class="two"><div><label class="f" for="f-correo">电子邮箱</label><input type="email" name="correo" id="f-correo" autocomplete="email" required></div><div><label class="f" for="f-telefono">电话</label><input type="tel" name="telefono" id="f-telefono" autocomplete="tel"></div></div>
+      <div class="two"><div><label class="f" for="f-cargo">职位（选填）</label><input type="text" name="cargo" id="f-cargo" autocomplete="organization-title"></div><div><label class="f" for="f-necesidad">您需要什么？</label><select name="necesidad" id="f-necesidad" required><option value="">请选择</option><option>资产组合管理</option><option>地产买卖</option><option>选址与扩张顾问</option><option>其他</option></select></div></div>
+      <div><label class="f" for="f-mensaje">请说明：城市、面积、时间</label><textarea name="mensaje" id="f-mensaje" rows="4"></textarea></div>
+      <label class="check"><input type="checkbox" name="comunicaciones" value="Sí"><span>我希望收到房源与市场动态（选填）。</span></label>
+      <button id="contact-submit" type="submit" class="btn btn-solid">发送留言</button>
+      <p id="contact-error" role="alert" class="err" hidden>发送失败。请稍后重试，或致电 +52 668 189 4960。</p>
+      <p class="legal">您的信息将被严格保密。您的数据将由 Oscar Arturo Kuroda Larrinaga（Klarock Corporate Real Estate）处理，用于受理并跟进您的咨询。请参阅完整的<a href="aviso-privacidad-en.html" class="lnk">隐私声明</a>（英文），您也可在其中行使 ARCO 权利。</p>
+    </form>
+    <div id="contact-success" role="status" hidden><h3>已收到您的留言</h3><p style="margin-top:10px">Klarock 合伙人会在 24 个工作小时内与您联系。</p></div>
+  </div>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="foot-grid"><div><img src="assets/images/logo.svg" alt="Klarock Corporate Real Estate" width="130" height="40"><p>墨西哥工业与商业地产。</p><p><a href="tel:+526681894960">+52 668 189 4960</a></p></div><div><h4>房源</h4><ul><li><a href="#propiedades">房源列表</a></li></ul></div><div><h4>服务</h4><ul><li><a href="servicio-venta-inmuebles-zh.html">销售与租赁</a></li><li><a href="servicio-asesoria-industrial-zh.html">选址顾问</a></li><li><a href="servicio-administracion-portafolios-zh.html">资产组合管理</a></li></ul></div><div><h4>Klarock</h4><ul><li><a href="#como-trabajamos">我们的工作方式</a></li><li><a href="blog-zh.html">博客</a></li><li><a href="#contacto">联系我们</a></li><li><a href="https://www.linkedin.com/company/grgrealty" target="_blank" rel="noopener noreferrer me">LinkedIn</a></li><li><a href="https://www.youtube.com/@Klarockmedia" target="_blank" rel="noopener noreferrer me">YouTube</a></li></ul></div></div>
+  <div class="foot-base"><p>© 2026 Klarock Corporate Real Estate.</p><p><a href="aviso-privacidad-en.html">隐私声明</a> <a href="terminos-y-condiciones-en.html">条款与条件</a></p></div>
+</div></footer>
+<script type="application/json" id="kl-i18n">{"area": "面积", "kind": "类型", "op": {"renta": "出租", "venta": "出售", "consultar": "价格面议"}, "count_all": "共 {t} 处房源", "count_some": "{n} / {t} 处房源", "park_title": "瓜达拉哈拉园区 {n} 个厂房单元", "park_media": "个出租单元", "park_where": "哈利斯科州 Zapopan 与 Tonalá", "park_open": "查看单元", "unit": "单元", "park": "园区", "town": "市镇", "built": "建筑面积", "map_show": "查看地图", "map_hide": "隐藏地图", "prefill": "您好，我想了解 {name} 的信息和可租情况（编号：{id}，地点：{where}）。", "lang": "zh", "types": {"nave": "工业厂房", "terreno": "土地", "comercial": "商业资产", "oficina": "写字楼"}, "send": "发送留言", "sending": "发送中…"}</script>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-<script>
-  // Nav background on scroll
-  const nav = document.getElementById('site-nav');
-  window.addEventListener('scroll', () => {
-    if (window.scrollY > 20) {
-      nav.classList.add('bg-navy-950/95','nav-blur','border-white/10');
-    } else {
-      nav.classList.remove('bg-navy-950/95','nav-blur','border-white/10');
-    }
-  });
-
-  // Mobile menu toggle
-  const menuBtn = document.getElementById('menu-btn');
-  const mobileMenu = document.getElementById('mobile-menu');
-  menuBtn.addEventListener('click', () => {
-    mobileMenu.classList.toggle('hidden');
-    menuBtn.setAttribute('aria-expanded', String(!mobileMenu.classList.contains('hidden')));
-    nav.classList.toggle('bg-navy-950/95', !mobileMenu.classList.contains('hidden'));
-    nav.classList.toggle('nav-blur', !mobileMenu.classList.contains('hidden'));
-    nav.classList.toggle('border-white/10', !mobileMenu.classList.contains('hidden'));
-  });
-  mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-    mobileMenu.classList.add('hidden');
-    menuBtn.setAttribute('aria-expanded', 'false');
-    if (window.scrollY <= 20) {
-      nav.classList.remove('bg-navy-950/95','nav-blur','border-white/10');
-    }
-  }));
-
-  // ===== 房源：数据 + 筛选 =====
-  const PROPERTY_TYPES = ['工业厂房', '工业用地', '商业用地', '多用途土地', '甲级写字楼', '商业资产'];
-  const CORRIDORS = ['边境走廊', '北部走廊', '巴希奥走廊', '中部走廊', '太平洋走廊'];
-
-  const TYPE_ICONS = {
-    '工业厂房': 'M3 21h18M5 21V7l8-4v18M13 21V11l6 3v7M9 9h1m-1 4h1m-1 4h1',
-    '工业用地': 'M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l5.447 2.724A1 1 0 0021 18.83V8.05a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7',
-    '多用途土地': 'M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l5.447 2.724A1 1 0 0021 18.83V8.05a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7',
-    '商业用地': 'M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l5.447 2.724A1 1 0 0021 18.83V8.05a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7',
-    '甲级写字楼': 'M3 21h18M6 21V9l6-4 6 4v12M9 9h.01M9 13h.01M9 17h.01M15 9h.01M15 13h.01M15 17h.01',
-    '商业资产': 'M3 9l1-5h16l1 5M4 9v10a1 1 0 001 1h14a1 1 0 001-1V9M4 9h16M9 21v-6h6v6',
-  };
-
-  // 真实房源。每新增一处房源，请添加到此数组中。
-  const properties = [
-    { name: 'Nave Industrial A — ecoPARAGON, Lerma', city: 'Lerma, Estado de México（墨西哥州莱尔马）', size: '15,180.38 平方米', type: '工业厂房', corridor: '中部走廊', status: '在建', mode: '出租', url: 'nave-ecoparagon-lerma-estado-de-mexico-zh.html', lat: 19.35, lng: -99.53,
-      photos: ['assets/images/properties/ecoparagon-lerma/render-nave.jpg', 'assets/images/properties/ecoparagon-lerma/render-oficinas.jpg', 'assets/images/properties/ecoparagon-lerma/plan-maestro.jpg', 'assets/images/properties/ecoparagon-lerma/obra-aerea.jpg'] },
-    { name: 'Nave Industrial El Cardenal — Culiacán', city: 'Culiacán, Sinaloa（西纳罗亚州库利亚坎）', size: '2,006 平方米', type: '工业厂房', corridor: '太平洋走廊', status: '2026年交付', mode: '出租', url: 'nave-cardenal-culiacan-zh.html', lat: 24.8091, lng: -107.3940,
-      photos: [
-        'assets/images/properties/cardenal-culiacan/interior-2.jpeg',
-        'assets/images/properties/cardenal-culiacan/aerial-1.jpg',
-      ] },
-    { name: 'Nave Industrial Clase A — San Luis Río Colorado', city: 'San Luis Río Colorado, Sonora（索诺拉州圣路易斯里奥科罗拉多）', size: '19,880 平方米 (214,000 平方英尺)', type: '工业厂房', corridor: '边境走廊', status: '现房可租', mode: '出租', url: 'nave-san-luis-rio-colorado-zh.html', lat: 32.4570, lng: -114.7728,
-      photos: [
-        'assets/images/properties/nave-san-luis-rio-colorado/exterior-2.jpeg',
-        'assets/images/properties/nave-san-luis-rio-colorado/exterior-1.jpeg',
-        'assets/images/properties/nave-san-luis-rio-colorado/exterior-3.jpeg',
-      ] },
-    { name: 'Nave Industrial Clase A — Edificio 1, INPARK San Luis Río Colorado', city: 'San Luis Río Colorado, Sonora（索诺拉州圣路易斯里奥科罗拉多）', size: '16,964 平方米 (182,600 平方英尺)', type: '工业厂房', corridor: '边境走廊', status: '现房可租', mode: '详询', url: 'nave-edificio1-inpark-san-luis-rio-colorado-zh.html', lat: 32.4518, lng: -114.7695,
-      photos: [
-        'assets/images/properties/edificio1-san-luis-rio-colorado/exterior-1.jpeg',
-        'assets/images/properties/edificio1-san-luis-rio-colorado/interior-1.jpeg',
-        'assets/images/properties/edificio1-san-luis-rio-colorado/aerial-1.jpeg',
-      ] },
-    { name: 'Nave Industrial Clase AAA — Ciénega de Flores, Nuevo León', city: 'Ciénega de Flores, Nuevo León（新莱昂州谢内加德弗洛雷斯）', size: '67,220 平方米可租（土地 97,777 平方米）', type: '工业厂房', corridor: '北部走廊', status: '现房可租', mode: '出租', url: 'nave-cienega-de-flores-nuevo-leon-zh.html', lat: 25.9545, lng: -100.1520,
-      photos: [
-        'assets/images/properties/nave-cienega-de-flores/aerial-1.jpeg',
-        'assets/images/properties/nave-cienega-de-flores/aerial-2.jpeg',
-        'assets/images/properties/nave-cienega-de-flores/aerial-3.jpeg',
-        'assets/images/properties/nave-cienega-de-flores/aerial-4.jpeg',
-      ] },
-    { name: '8 Naves Industriales — Parque Industrial San Ramón, Nogales', city: 'Nogales, Sonora（索诺拉州诺加莱斯）', size: '8栋 · 1,255至17,856平方米（共41,349平方米）', type: '工业厂房', corridor: '边境走廊', status: '现房可租', mode: '出租', url: 'naves-parque-industrial-san-ramon-nogales-zh.html', lat: 31.2920, lng: -110.9440,
-      photos: [
-        'assets/images/properties/nogales-san-ramon/nave-12-exterior.jpeg',
-        'assets/images/properties/nogales-san-ramon/nave-10-exterior.jpeg',
-        'assets/images/properties/nogales-san-ramon/nave-15-exterior.jpeg',
-        'assets/images/properties/nogales-san-ramon/nave-12-interior.jpeg',
-      ] },
-    { name: 'Land & Commercial Asset — Blvd. Emiliano Zapata, Culiacán', city: 'Culiacán, Sinaloa（西纳罗亚州库利亚坎）', size: '10,248.70 平方米土地（建筑面积2,434.54平方米）', type: '商业资产', corridor: '太平洋走廊', status: '现房可售', mode: '出售', url: 'terreno-blvd-emiliano-zapata-culiacan-zh.html', lat: 24.77796, lng: -107.44174,
-      photos: [
-        'assets/images/properties/terreno-blvd-emiliano-zapata-culiacan/fachada-principal.jpeg',
-        'assets/images/properties/terreno-blvd-emiliano-zapata-culiacan/entrada-oficinas.jpeg',
-        'assets/images/properties/terreno-blvd-emiliano-zapata-culiacan/patio-maniobras.jpeg',
-        'assets/images/properties/terreno-blvd-emiliano-zapata-culiacan/acceso-blvd-zapata.jpeg',
-      ] },
-    { name: '2 Premium Lots — Calzada Camarón Sábalo, Mazatlán', city: 'Mazatlán, Sinaloa（西纳罗亚州马萨特兰）', size: '703.58 平方米（1号地块527.83平方米 + 2号地块175.75平方米）', type: '商业用地', corridor: '太平洋走廊', status: '现房可售', mode: '出售', url: 'terreno-camaron-sabalo-mazatlan-zh.html', lat: 23.2350, lng: -106.4170,
-      photos: [
-        'assets/images/properties/terreno-camaron-sabalo-mazatlan/aerial-lotes.jpeg',
-        'assets/images/properties/terreno-camaron-sabalo-mazatlan/ubicacion-zona-dorada.jpeg',
-      ] },
-    { name: '38-Hectare Land — Tijuana–Rosarito Free Highway', city: 'Tijuana, Baja California（下加利福尼亚州蒂华纳）', size: '38公顷（380,000平方米）', type: '多用途土地', corridor: '边境走廊', status: '现房可售', mode: '出售', url: 'terreno-38-hectareas-tijuana-rosarito-zh.html', lat: 32.4176, lng: -117.0403,
-      photos: [
-        'assets/images/properties/terreno-38-hectareas-tijuana-rosarito/aerial-poligono.jpeg',
-        'assets/images/properties/terreno-38-hectareas-tijuana-rosarito/vista-3d-oblicua.jpeg',
-        'assets/images/properties/terreno-38-hectareas-tijuana-rosarito/mapa-ubicacion.jpeg',
-        'assets/images/properties/terreno-38-hectareas-tijuana-rosarito/aerial-vertical.jpeg',
-      ] },
-    { name: 'A01 — Nextipac II', city: 'Zapopan, Jalisco（哈利斯科州）', size: '建筑面积987.64平方米（占地1,063.97平方米）', type: '工业厂房', corridor: '太平洋走廊', status: '现房可租', mode: '出租', url: 'elite-nextipac-ii-a01-zh.html', lat: 20.79, lng: -103.465,
-      photos: ['assets/images/properties/elite-industrial/plano-nextipac-ii.jpg'] },
-    { name: 'B06 — Nextipac II', city: 'Zapopan, Jalisco（哈利斯科州）', size: '建筑面积892.00平方米（占地856.67平方米）', type: '工业厂房', corridor: '太平洋走廊', status: '现房可租', mode: '出租', url: 'elite-nextipac-ii-b06-zh.html', lat: 20.79, lng: -103.465,
-      photos: ['assets/images/properties/elite-industrial/plano-nextipac-ii.jpg'] },
-    { name: 'B18, B19 — Nextipac II', city: 'Zapopan, Jalisco（哈利斯科州）', size: '建筑面积1,976.29平方米（占地2,219.05平方米）', type: '工业厂房', corridor: '太平洋走廊', status: '现房可租', mode: '出租', url: 'elite-nextipac-ii-b18-b19-zh.html', lat: 20.79, lng: -103.465,
-      photos: ['assets/images/properties/elite-industrial/plano-nextipac-ii.jpg'] },
-    { name: 'A10 — Circuito Metropolitano I', city: 'Zapopan, Jalisco（哈利斯科州）', size: '建筑面积649.01平方米（占地686.22平方米）', type: '工业厂房', corridor: '太平洋走廊', status: '现房可租', mode: '出租', url: 'elite-circuito-metropolitano-i-a10-zh.html', lat: 20.61, lng: -103.34,
-      photos: ['assets/images/properties/elite-industrial/plano-circuito-metropolitano-i.jpg'] },
-    { name: 'B10 — Circuito Metropolitano I', city: 'Zapopan, Jalisco（哈利斯科州）', size: '建筑面积761.02平方米（占地771.35平方米）', type: '工业厂房', corridor: '太平洋走廊', status: '现房可租', mode: '出租', url: 'elite-circuito-metropolitano-i-b10-zh.html', lat: 20.61, lng: -103.34,
-      photos: ['assets/images/properties/elite-industrial/plano-circuito-metropolitano-i.jpg'] },
-    { name: 'A01 — Periférico Oriente II', city: 'Tonalá, Jalisco（哈利斯科州）', size: '建筑面积576.69平方米（占地635.87平方米）', type: '工业厂房', corridor: '太平洋走廊', status: '现房可租', mode: '出租', url: 'elite-periferico-oriente-ii-a01-zh.html', lat: 20.63, lng: -103.22,
-      photos: ['assets/images/properties/elite-industrial/plano-periferico-oriente-ii.jpg'] },
-    { name: 'A02 — Periférico Oriente II', city: 'Tonalá, Jalisco（哈利斯科州）', size: '建筑面积695.36平方米（占地750.86平方米）', type: '工业厂房', corridor: '太平洋走廊', status: '现房可租', mode: '出租', url: 'elite-periferico-oriente-ii-a02-zh.html', lat: 20.63, lng: -103.22,
-      photos: ['assets/images/properties/elite-industrial/plano-periferico-oriente-ii.jpg'] },
-    { name: 'A01, A02 — Periférico Oriente II', city: 'Tonalá, Jalisco（哈利斯科州）', size: '建筑面积1,272.05平方米（占地1,386.73平方米）', type: '工业厂房', corridor: '太平洋走廊', status: '现房可租', mode: '出租', url: 'elite-periferico-oriente-ii-a01-a02-zh.html', lat: 20.63, lng: -103.22,
-      photos: ['assets/images/properties/elite-industrial/plano-periferico-oriente-ii.jpg'] },
-    { name: 'B10 — Periférico Oriente II', city: 'Tonalá, Jalisco（哈利斯科州）', size: '建筑面积679.08平方米（占地722.73平方米）', type: '工业厂房', corridor: '太平洋走廊', status: '现房可租', mode: '出租', url: 'elite-periferico-oriente-ii-b10-zh.html', lat: 20.63, lng: -103.22,
-      photos: ['assets/images/properties/elite-industrial/plano-periferico-oriente-ii.jpg'] },
-    { name: 'D02 — Periférico Oriente II', city: 'Tonalá, Jalisco（哈利斯科州）', size: '建筑面积583.10平方米（占地657.83平方米）', type: '工业厂房', corridor: '太平洋走廊', status: '现房可租', mode: '出租', url: 'elite-periferico-oriente-ii-d02-zh.html', lat: 20.63, lng: -103.22,
-      photos: ['assets/images/properties/elite-industrial/plano-periferico-oriente-ii.jpg'] },
-    { name: 'D02, D03 — Periférico Oriente II', city: 'Tonalá, Jalisco（哈利斯科州）', size: '建筑面积1,245.27平方米（占地1,390.71平方米）', type: '工业厂房', corridor: '太平洋走廊', status: '现房可租', mode: '出租', url: 'elite-periferico-oriente-ii-d02-d03-zh.html', lat: 20.63, lng: -103.22,
-      photos: ['assets/images/properties/elite-industrial/plano-periferico-oriente-ii.jpg'] },
-  ];
-
-  const state = { tipo: '全部', corredor: '全部' };
-
-  function renderFilters() {
-    const tipoWrap = document.getElementById('filtro-tipo');
-    const corredorWrap = document.getElementById('filtro-corredor');
-
-    const tipoBtn = (label) => `<button type="button" data-tipo="${label}" aria-pressed="${state.tipo === label}" class="filtro-tipo-btn text-xs sm:text-sm px-4 py-2 rounded-sm border transition-colors ${state.tipo === label ? 'bg-gold-500 border-gold-500 text-navy-950 font-semibold' : 'border-white/15 text-slate-300 hover:border-gold-400'}">${label}</button>`;
-    tipoWrap.innerHTML = tipoBtn('全部') + PROPERTY_TYPES.map(tipoBtn).join('');
-
-    const corredorBtn = (label) => `<button type="button" data-corredor="${label}" aria-pressed="${state.corredor === label}" class="filtro-corredor-btn text-xs sm:text-sm px-4 py-2 rounded-sm border transition-colors ${state.corredor === label ? 'bg-navy-700 border-gold-400 text-white' : 'border-white/10 text-slate-400 hover:border-gold-400'}">${label}</button>`;
-    corredorWrap.innerHTML = corredorBtn('全部') + CORRIDORS.map(corredorBtn).join('');
-
-    tipoWrap.querySelectorAll('.filtro-tipo-btn').forEach(btn => btn.addEventListener('click', () => {
-      state.tipo = btn.dataset.tipo;
-      renderFilters();
-      renderProperties();
-    }));
-    corredorWrap.querySelectorAll('.filtro-corredor-btn').forEach(btn => btn.addEventListener('click', () => {
-      state.corredor = btn.dataset.corredor;
-      renderFilters();
-      renderProperties();
-    }));
-  }
-
-  function propertyCard(p) {
-    const badgeClass = p.status === '现房可租'
-      ? 'bg-gold-500 text-navy-950'
-      : 'border border-gold-400/60 text-gold-400';
-    const photo = p.photos && p.photos.length ? p.photos[0] : '';
-    const media = photo
-      ? `<img src="${photo}" alt="${p.name}" loading="lazy" decoding="async" class="absolute inset-0 h-full w-full object-cover" onerror="this.remove()">`
-      : `<svg class="h-12 w-12 text-white/15" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="${TYPE_ICONS[p.type] || ''}"/></svg>`;
-    const photoCount = p.photos && p.photos.length > 1
-      ? `<span class="absolute bottom-3 right-3 bg-navy-950/80 text-white text-xs px-2 py-1 rounded-sm">1 / ${p.photos.length}</span>`
-      : '';
-    return `
-      <div class="border border-white/10 rounded-sm overflow-hidden card-hover">
-        <div class="h-44 bg-grid bg-navy-800 relative flex items-center justify-center">
-          ${media}
-          <span class="absolute top-4 left-4 z-10 text-xs font-semibold px-3 py-1 rounded-sm ${badgeClass}">${p.status}</span>
-          ${photoCount}
-        </div>
-        <div class="p-6">
-          <p class="text-xs uppercase tracking-wider text-gold-400 mb-2">${p.type} · ${p.corridor}</p>
-          <h3 class="text-white font-semibold text-lg mb-2">${p.name}</h3>
-          <p class="text-sm text-slate-400 mb-4">${p.city}</p>
-          <div class="flex items-center gap-3 text-sm text-slate-300 border-t border-white/10 pt-4">
-            <span>${p.size}</span>
-            <span class="text-white/20">·</span>
-            <span>${p.mode}</span>
-          </div>
-          ${p.url ? `<a href="${p.url}" class="mt-4 inline-flex items-center gap-1 text-sm text-gold-400 hover:text-gold-300 font-medium">查看详情 →</a>` : ''}
-        </div>
-      </div>`;
-  }
-
-  function renderProperties() {
-    const filtered = properties.filter(p =>
-      (state.tipo === '全部' || p.type === state.tipo) &&
-      (state.corredor === '全部' || p.corridor === state.corredor)
-    );
-    document.getElementById('propiedades-grid').innerHTML = filtered.map(propertyCard).join('');
-    document.getElementById('propiedades-grid').classList.toggle('hidden', filtered.length === 0);
-    document.getElementById('propiedades-empty').classList.toggle('hidden', filtered.length !== 0);
-    document.getElementById('propiedades-count').textContent = `显示 ${filtered.length} / ${properties.length} 个房源`;
-  }
-
-  renderFilters();
-  renderProperties();
-
-  // ===== 房源地图 =====
-  function initPropertiesMap() {
-    const mapEl = document.getElementById('properties-map');
-    if (!mapEl || typeof L === 'undefined') return;
-
-    const map = L.map('properties-map', { scrollWheelZoom: false }).setView([23.6, -102.5], 5);
-
-    // Tiles de OpenStreetMap (no requieren API key). El tono oscuro se aplica por CSS (.leaflet-tile-pane).
-    // Nota: CARTO (basemaps.cartocdn.com) ahora exige API key y muestra "API KEY REQUIRED".
-    let tileErrors = 0, tileLoads = 0;
-    const baseLayer = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors',
-      maxZoom: 19,
-    }).addTo(map);
-    baseLayer.on('tileload', () => { tileLoads++; });
-    baseLayer.on('tileerror', () => {
-      tileErrors++;
-      if (tileErrors >= 4 && tileLoads === 0 && !mapEl.querySelector('.map-fallback-note')) {
-        const note = document.createElement('p');
-        note.className = 'map-fallback-note';
-        note.style.cssText = 'position:absolute;left:12px;right:12px;bottom:28px;z-index:1000;margin:0;padding:8px 12px;font-size:12px;color:#cbd5e1;background:rgba(7,15,28,.85);border:1px solid rgba(255,255,255,.1);';
-        note.textContent = '底图无法加载，房产列表见下方。';
-        mapEl.appendChild(note);
-      }
-    });
-
-    const goldIcon = L.divIcon({
-      className: '',
-      html: '<div style="width:16px;height:16px;border-radius:50%;background:#d4b45f;border:3px solid #0b1626;box-shadow:0 0 0 2px #d4b45f;"></div>',
-      iconSize: [16, 16],
-      iconAnchor: [8, 8],
-      popupAnchor: [0, -8],
-    });
-
-    const withCoords = properties.filter(p => p.lat && p.lng);
-    const bounds = [];
-
-    withCoords.forEach(p => {
-      const marker = L.marker([p.lat, p.lng], { icon: goldIcon }).addTo(map);
-      const photo = p.photos && p.photos[0] ? p.photos[0] : '';
-      const popupHtml = `
-        <div style="width:200px;font-family:'Noto Sans SC',sans-serif;">
-          ${photo ? `<img src="${photo}" alt="${p.name}" style="width:100%;height:100px;object-fit:cover;border-radius:2px;margin-bottom:8px;">` : ''}
-          <p style="font-size:10px;text-transform:uppercase;letter-spacing:0.05em;color:#a5812f;margin:0 0 4px;">${p.type}</p>
-          <p style="font-size:13px;font-weight:600;color:#0b1626;margin:0 0 4px;line-height:1.3;">${p.name}</p>
-          <p style="font-size:11px;color:#4b5563;margin:0 0 8px;">${p.city}</p>
-          ${p.url ? `<a href="${p.url}" style="font-size:12px;color:#a5812f;font-weight:600;text-decoration:none;">查看详情 →</a>` : ''}
-        </div>`;
-      marker.bindPopup(popupHtml);
-      bounds.push([p.lat, p.lng]);
-    });
-
-    if (bounds.length > 1) {
-      map.fitBounds(bounds, { padding: [40, 40], maxZoom: 7 });
-    } else if (bounds.length === 1) {
-      map.setView(bounds[0], 6);
-    }
-  }
-  initPropertiesMap();
-
-  // Contact form: submits to Formspree via AJAX
-  const FORMSPREE_ID = 'mgogjlkw';
-  const contactForm = document.getElementById('contact-form');
-  const contactSubmit = document.getElementById('contact-submit');
-  const contactError = document.getElementById('contact-error');
-  const contactSuccess = document.getElementById('contact-success');
-
-  // 当从某个房源详情页的按钮跳转过来时自动填充
-  // (?propiedad_id=...&propiedad=...&ubicacion=...&tipo=...&operacion=...&origen=文件名.html#contacto)
-  (function prefillFromProperty(){
-    const params = new URLSearchParams(window.location.search);
-    const propertyId = params.get('propiedad_id');
-    if (!propertyId) return;
-
-    const propertyName = params.get('propiedad') || '';
-    const ubicacion = params.get('ubicacion') || '';
-    const operacion = params.get('operacion') || '';
-    const origen = params.get('origen') || '';
-
-    const fieldId = document.getElementById('field-property-id');
-    const fieldName = document.getElementById('field-property-name');
-    const fieldUrl = document.getElementById('field-property-url');
-    if (fieldId) fieldId.value = propertyId;
-    if (fieldName) fieldName.value = propertyName;
-    if (fieldUrl) fieldUrl.value = origen ? new URL(origen, window.location.href).href : '';
-
-    const mensaje = contactForm.querySelector('[name="mensaje"]');
-    if (mensaje && !mensaje.value) {
-      mensaje.value = `您好，我想了解 ${propertyName}（编号：${propertyId}，位置：${ubicacion}）的详细信息及可用情况。`;
-    }
-
-    const necesidad = contactForm.querySelector('[name="necesidad"]');
-    if (necesidad) {
-      const match = operacion === '出售' ? '地产买卖' : '选址与扩张顾问';
-      [...necesidad.options].some(opt => opt.value === match && (necesidad.value = match, true));
-    }
-  })();
-
-  contactForm.addEventListener('submit', function(e){
-    e.preventDefault();
-    contactError.classList.add('hidden');
-    contactSubmit.disabled = true;
-    contactSubmit.textContent = '发送中…';
-
-    fetch(`https://formspree.io/f/${FORMSPREE_ID}`, {
-      method: 'POST',
-      body: new FormData(contactForm),
-      headers: { 'Accept': 'application/json' }
-    }).then(response => {
-      if (response.ok) {
-        contactForm.classList.add('hidden');
-        contactSuccess.classList.remove('hidden');
-        try {
-          const leadParams = {
-            property_id: contactForm.querySelector('[name="property_id"]').value || undefined,
-            property_name: contactForm.querySelector('[name="property_name"]').value || undefined,
-            necesidad: contactForm.querySelector('[name="necesidad"]').value || undefined
-          };
-          if (typeof gtag === 'function') gtag('event', 'generate_lead_property', leadParams);
-          if (typeof fbq === 'function') fbq('trackCustom', 'generate_lead_property', leadParams);
-          if (typeof fbq === 'function') {
-            const leadMeta = {};
-            if (leadParams.property_name) leadMeta.content_name = leadParams.property_name;
-            if (leadParams.necesidad) leadMeta.content_category = leadParams.necesidad;
-            fbq('track', 'Lead', leadMeta);
-          }
-        } catch (err) { /* 追踪出错也不能影响提交确认 */ }
-      } else {
-        throw new Error('submit failed');
-      }
-    }).catch(() => {
-      contactError.classList.remove('hidden');
-      contactSubmit.disabled = false;
-      contactSubmit.textContent = '联系合伙人董事';
-    });
-  });
-</script>
-
+<script src="assets/data/propiedades.js?v=20261128"></script>
+<script src="assets/js/home.js?v=20261128"></script>
 <script src="assets/js/cookie-consent.js" defer></script>
 <script src="assets/js/site-enhancements.js" defer></script>
 </body>

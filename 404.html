@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#0b1626">
+<meta name="theme-color" content="#ffffff">
 <meta name="robots" content="noindex, follow">
 <title>Página no encontrada | Klarock</title>
 <meta name="description" content="La página que buscas no existe o cambió de dirección. Regresa al inicio de Klarock Corporate Real Estate.">
 <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   html { scroll-behavior: smooth; }
   body { background:#0b1626; }
@@ -47,15 +47,20 @@ try { if (localStorage.getItem('klarock_cookie_consent') === 'granted') fbq('con
 fbq('track', 'PageView');
 </script>
 <link rel="stylesheet" href="assets/css/site-enhancements.css">
+<link rel="stylesheet" href="assets/css/shell.css?v=20261128">
+<link rel="stylesheet" href="assets/css/theme-light.css?v=20261128">
 </head>
-<body class="bg-navy-900 text-slate-200 font-sans antialiased">
+<body class="light bg-navy-900 text-slate-200 font-sans antialiased">
 
-<header class="border-b border-white/10">
-  <div class="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center">
-    <a href="/" class="flex items-center">
-      <img src="/assets/images/logo.svg" alt="Klarock Corporate Real Estate" class="h-12 w-auto">
-    </a>
+<div class="topbar"><div class="wrap"><span class="tagline">Real estate industrial y comercial en México</span><nav><a href="tel:+526681894960">+52 668 189 4960</a></nav></div></div>
+<header id="site-nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="index.html"><img src="assets/images/logo.svg" alt="Klarock Corporate Real Estate" width="140" height="42"></a>
+    <nav class="nav-links"><a href="index.html#propiedades">Propiedades</a><a href="index.html#servicios">Servicios</a><a href="index.html#investigacion">Investigación</a><a href="index.html#mercados">Mercados</a><a href="blog.html">Blog</a><a href="index.html#contacto">Contacto</a></nav>
+    <a class="btn btn-solid nav-cta" href="index.html#contacto">Hablar con un asesor</a>
+    <button type="button" id="menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú"><svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg></button>
   </div>
+  <div id="mobile-menu" class="hidden"><a href="index.html#propiedades">Propiedades</a><a href="index.html#servicios">Servicios</a><a href="index.html#investigacion">Investigación</a><a href="index.html#mercados">Mercados</a><a href="blog.html">Blog</a><a href="index.html#contacto">Contacto</a><a href="tel:+526681894960">+52 668 189 4960</a></div>
 </header>
 
 <main id="contenido" class="relative min-h-[calc(100vh-5rem)] bg-grid hero-glow flex items-center">

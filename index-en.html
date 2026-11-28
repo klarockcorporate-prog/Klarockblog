@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#0b1626">
+<meta name="theme-color" content="#0b1f3a">
 <title>Industrial Buildings & Land in Mexico | Klarock</title>
 <meta name="description" content="Industrial buildings and industrial land for lease and sale in Mexico. Klarock manages corporate portfolios and advises on site selection and expansion.">
 <link rel="canonical" href="https://klarock.mx/index-en.html">
@@ -117,31 +117,10 @@
 <!-- Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <!-- Leaflet (map) -->
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
 
-<style>
-  html { scroll-behavior: smooth; }
-  body { background:#0b1626; }
-  .bg-grid {
-    background-image:
-      linear-gradient(rgba(212,180,95,0.06) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(212,180,95,0.06) 1px, transparent 1px);
-    background-size: 48px 48px;
-  }
-  .hero-glow {
-    background: radial-gradient(60% 60% at 75% 20%, rgba(212,180,95,0.16) 0%, rgba(11,22,38,0) 70%);
-  }
-  .card-hover { transition: transform .35s ease, border-color .35s ease, box-shadow .35s ease; }
-  .card-hover:hover { transform: translateY(-4px); border-color: rgba(212,180,95,0.5); box-shadow: 0 20px 40px -20px rgba(0,0,0,0.6); }
-  .nav-blur { backdrop-filter: blur(10px); }
-  ::selection { background: #d4b45f; color: #0b1626; }
-  /* Mapa: oscurece los tiles claros de OpenStreetMap para igualar el tema del sitio */
-  #properties-map .leaflet-tile-pane { filter: invert(100%) hue-rotate(180deg) brightness(1.2) contrast(1.2) saturate(.5); }
-  #properties-map { background: #1b1f26; }
-</style>
 <link rel="stylesheet" href="assets/css/tailwind.css">
 <!-- Google Analytics 4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-8R4KR50Q9C"></script>
@@ -165,828 +144,104 @@ fbq('init', '288640598135718');
 try { if (localStorage.getItem('klarock_cookie_consent') === 'granted') fbq('consent', 'grant'); } catch (e) {}
 fbq('track', 'PageView');
 </script>
+<link rel="preload" as="image" href="assets/images/web/nave-cienega-de-flores-aerial-4-1280.webp" imagesrcset="assets/images/web/nave-cienega-de-flores-aerial-4-900.webp 900w, assets/images/web/nave-cienega-de-flores-aerial-4-1280.webp 1280w" imagesizes="100vw">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/site-enhancements.css">
+<link rel="stylesheet" href="assets/css/shell.css?v=20261128">
+<link rel="stylesheet" href="assets/css/home.css?v=20261128">
+<script type="application/ld+json" id="kl-listings">{"@context":"https://schema.org","@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"Class AAA Industrial Building, Ciénega de Flores, Nuevo León","url":"https://klarock.mx/nave-cienega-de-flores-nuevo-leon-en.html"},{"@type":"ListItem","position":2,"name":"Industrial Building A, ecoPARAGON, Lerma","url":"https://klarock.mx/nave-ecoparagon-lerma-estado-de-mexico-en.html"},{"@type":"ListItem","position":3,"name":"Class A Industrial Building, San Luis Río Colorado","url":"https://klarock.mx/nave-san-luis-rio-colorado-en.html"},{"@type":"ListItem","position":4,"name":"Class A Industrial Building, Building 1, INPARK San Luis Río Colorado","url":"https://klarock.mx/nave-edificio1-inpark-san-luis-rio-colorado-en.html"},{"@type":"ListItem","position":5,"name":"8 Industrial Buildings, San Ramón Industrial Park, Nogales","url":"https://klarock.mx/naves-parque-industrial-san-ramon-nogales-en.html"},{"@type":"ListItem","position":6,"name":"38-Hectare Land, Tijuana–Rosarito Free Highway","url":"https://klarock.mx/terreno-38-hectareas-tijuana-rosarito-en.html"},{"@type":"ListItem","position":7,"name":"El Cardenal Industrial Building, Culiacán","url":"https://klarock.mx/nave-cardenal-culiacan-en.html"},{"@type":"ListItem","position":8,"name":"Land & Commercial Asset, Blvd. Emiliano Zapata, Culiacán","url":"https://klarock.mx/terreno-blvd-emiliano-zapata-culiacan-en.html"},{"@type":"ListItem","position":9,"name":"2 Premium Lots, Calzada Camarón Sábalo, Mazatlán","url":"https://klarock.mx/terreno-camaron-sabalo-mazatlan-en.html"},{"@type":"ListItem","position":10,"name":"A01 Building, Nextipac II","url":"https://klarock.mx/elite-nextipac-ii-a01-en.html"},{"@type":"ListItem","position":11,"name":"B06 Building, Nextipac II","url":"https://klarock.mx/elite-nextipac-ii-b06-en.html"},{"@type":"ListItem","position":12,"name":"B18, B19 Building, Nextipac II","url":"https://klarock.mx/elite-nextipac-ii-b18-b19-en.html"},{"@type":"ListItem","position":13,"name":"A10 Building, Circuito Metropolitano I","url":"https://klarock.mx/elite-circuito-metropolitano-i-a10-en.html"},{"@type":"ListItem","position":14,"name":"B10 Building, Circuito Metropolitano I","url":"https://klarock.mx/elite-circuito-metropolitano-i-b10-en.html"},{"@type":"ListItem","position":15,"name":"A01 Building, Periférico Oriente II","url":"https://klarock.mx/elite-periferico-oriente-ii-a01-en.html"},{"@type":"ListItem","position":16,"name":"A02 Building, Periférico Oriente II","url":"https://klarock.mx/elite-periferico-oriente-ii-a02-en.html"},{"@type":"ListItem","position":17,"name":"A01, A02 Building, Periférico Oriente II","url":"https://klarock.mx/elite-periferico-oriente-ii-a01-a02-en.html"},{"@type":"ListItem","position":18,"name":"B10 Building, Periférico Oriente II","url":"https://klarock.mx/elite-periferico-oriente-ii-b10-en.html"},{"@type":"ListItem","position":19,"name":"D02 Building, Periférico Oriente II","url":"https://klarock.mx/elite-periferico-oriente-ii-d02-en.html"},{"@type":"ListItem","position":20,"name":"D02, D03 Building, Periférico Oriente II","url":"https://klarock.mx/elite-periferico-oriente-ii-d02-d03-en.html"}]}</script>
 </head>
 
-<body class="bg-navy-900 text-slate-200 font-sans antialiased">
-<a href="#contenido" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:bg-gold-500 focus:text-navy-950 focus:px-4 focus:py-2 focus:rounded-sm focus:font-semibold">Skip to main content</a>
-<!-- ============ NAV ============ -->
-<header id="site-nav" class="fixed top-0 inset-x-0 z-50 border-b border-white/0 transition-colors duration-300">
-  <div class="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between">
-    <a href="#" class="flex items-center">
-      <img src="assets/images/logo.svg" alt="Klarock Corporate Real Estate" class="h-12 w-auto" onerror="this.style.display='none'">
-    </a>
-    <nav class="hidden lg:flex items-center gap-6 xl:gap-10 text-sm font-medium text-slate-300 whitespace-nowrap">
-      <a href="#servicios" class="hover:text-gold-400 transition-colors">Services</a>
-      <a href="#propiedades" class="hover:text-gold-400 transition-colors">Properties</a>
-      <a href="#mercados" class="hover:text-gold-400 transition-colors">Markets</a>
-      <a href="blog-en.html" class="hover:text-gold-400 transition-colors">Insights</a>
-      <a href="#autoridad" class="hover:text-gold-400 transition-colors">Why Klarock</a>
-      <a href="#metricas" class="hover:text-gold-400 transition-colors">Results</a>
-      <a href="#contacto" class="hover:text-gold-400 transition-colors">Contact</a>
-    </nav>
-    <div class="hidden lg:flex items-center gap-3 text-sm font-medium text-slate-400 mr-2 whitespace-nowrap shrink-0">
-      <a href="index.html" class="hover:text-gold-400 transition-colors">ES</a>
-      <span class="text-white/15">|</span>
-      <a href="index-zh.html" class="hover:text-gold-400 transition-colors">中文</a>
-    </div>
-    <button id="menu-btn" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden flex items-center justify-center h-11 w-11 border border-gold-400/40 rounded-sm text-gold-400 bg-navy-950/60" aria-label="Open menu">
-      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
-    </button>
+<body class="home">
+<a href="#contenido" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[70] focus:bg-white focus:px-4 focus:py-2">Skip to content</a>
+<div class="topbar"><div class="wrap"><span class="tagline">Industrial and commercial real estate in Mexico</span><nav><a href="tel:+526681894960">+52 668 189 4960</a><a href="index.html" lang="es">Español</a><a href="index-zh.html" lang="zh">中文</a></nav></div></div>
+<header id="site-nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#"><img src="assets/images/logo.svg" alt="Klarock Corporate Real Estate" width="140" height="42"></a>
+    <nav class="nav-links"><a href="#propiedades">Properties</a><a href="#servicios">Services</a><a href="#investigacion">Research</a><a href="#mercados">Markets</a><a href="blog-en.html">Blog</a><a href="#contacto">Contact</a></nav>
+    <a class="btn btn-solid nav-cta" href="#contacto">Talk to an advisor</a>
+    <button type="button" id="menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"><svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg></button>
   </div>
-  <!-- Mobile menu -->
-  <div id="mobile-menu" class="hidden lg:hidden fixed top-20 inset-x-0 z-40 bg-navy-950 border-t border-white/10 px-6 py-8 space-y-1 max-h-[calc(100vh-5rem)] overflow-y-auto">
-    <a href="#servicios" class="block py-3 text-base font-medium text-white hover:text-gold-400 border-b border-white/5">Services</a>
-    <a href="#propiedades" class="block py-3 text-base font-medium text-white hover:text-gold-400 border-b border-white/5">Properties</a>
-    <a href="#mercados" class="block py-3 text-base font-medium text-white hover:text-gold-400 border-b border-white/5">Markets</a>
-    <a href="blog-en.html" class="block py-3 text-base font-medium text-white hover:text-gold-400 border-b border-white/5">Insights</a>
-    <a href="#autoridad" class="block py-3 text-base font-medium text-white hover:text-gold-400 border-b border-white/5">Why Klarock</a>
-    <a href="#metricas" class="block py-3 text-base font-medium text-white hover:text-gold-400 border-b border-white/5">Results</a>
-    <a href="#contacto" class="block py-3 text-base font-medium text-white hover:text-gold-400 border-b border-white/5">Contact</a>
-    <div class="flex gap-4 py-3 text-base font-medium text-slate-400">
-      <a href="index.html" class="hover:text-gold-400">ES</a>
-      <a href="index-zh.html" class="hover:text-gold-400">中文</a>
-    </div>
-  </div>
+  <div id="mobile-menu" hidden><a href="#propiedades">Properties</a><a href="#servicios">Services</a><a href="#investigacion">Research</a><a href="#mercados">Markets</a><a href="blog-en.html">Blog</a><a href="#contacto">Contact</a><a href="tel:+526681894960">+52 668 189 4960</a></div>
 </header>
-
 <main id="contenido">
-
-<!-- ============ HERO ============ -->
-<section class="relative pt-40 pb-28 lg:pt-52 lg:pb-36 bg-grid hero-glow overflow-hidden">
-  <video data-hero muted loop playsinline preload="metadata" poster="assets/images/hero-poster.jpg" aria-hidden="true" class="absolute inset-y-0 right-0 w-full sm:w-2/3 lg:w-2/5 h-full object-cover opacity-60" onerror="this.remove()">
-    <source data-src="assets/video/hero-intro.mp4" type="video/mp4">
-  </video>
-  <div class="absolute inset-y-0 right-0 w-full sm:w-2/3 lg:w-2/5 bg-gradient-to-r from-navy-900 via-navy-900/40 to-transparent"></div>
-  <div class="absolute inset-0 bg-navy-900/30"></div>
-  <div class="max-w-7xl mx-auto px-6 lg:px-10 relative">
-    <p class="text-gold-400 text-xs font-semibold tracking-[0.25em] uppercase mb-6">
-      Corporate & Industrial Real Estate · Mexico
-    </p>
-    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl leading-[1.08] text-white max-w-4xl">
-      We drive Mexico's commercial and industrial growth.
-    </h1>
-    <p class="mt-7 text-lg text-slate-300 max-w-2xl leading-relaxed">
-      Klarock manages corporate real estate portfolios, sells commercial spaces and large-scale industrial buildings, and designs leasing and expansion strategies for the multinationals operating and growing in the country.
-    </p>
-    <div class="mt-10 flex flex-col sm:flex-row gap-4">
-      <a href="#propiedades" class="inline-flex justify-center items-center gap-2 bg-gold-500 hover:bg-gold-400 text-navy-950 font-semibold px-7 py-4 rounded-sm transition-colors">
-        View available properties
-      </a>
-      <a href="#contacto" class="inline-flex justify-center items-center gap-2 border border-white/20 hover:border-gold-400 text-white font-medium px-7 py-4 rounded-sm transition-colors">
-        Schedule an executive consultation
-      </a>
-    </div>
-    <div class="kl-quick"><span>Browse by city:</span><a href="nave-industrial-clase-aaa-monterrey-en.html">Monterrey</a><a href="naves-industriales-guadalajara-en.html">Guadalajara</a><a href="naves-industriales-culiacan-en.html">Culiacán</a><a href="naves-industriales-nogales-sonora-en.html">Nogales</a><a href="naves-industriales-san-luis-rio-colorado-en.html">San Luis Río Colorado</a><a href="terrenos-industriales-mexico-en.html">Land</a></div>
-
-    <!-- Trust metrics strip -->
-    <div class="mt-20 grid grid-cols-2 lg:grid-cols-4 gap-8 border-t border-white/10 pt-10">
-      <div>
-        <p class="font-serif text-3xl lg:text-4xl text-white">100,000<span class="text-gold-400">+ m²</span></p>
-        <p class="mt-1 text-xs uppercase tracking-wider text-slate-400">Sold and developed</p>
+<section class="hero">
+  <div class="hero-media"><img src="assets/images/web/nave-cienega-de-flores-aerial-4-1280.webp" srcset="assets/images/web/nave-cienega-de-flores-aerial-4-900.webp 900w, assets/images/web/nave-cienega-de-flores-aerial-4-1280.webp 1280w" sizes="100vw" width="1280" height="720" alt="Aerial view of the industrial buildings in Ciénega de Flores, Nuevo León" fetchpriority="high"></div>
+  <div class="wrap">
+    <h1>Industrial buildings, land and commercial property for lease and sale in Mexico</h1>
+    <p class="hero-sub">Search our inventory, or tell us what you need and we will look for it with you.</p>
+    <form id="hero-search" class="search" role="search" action="#propiedades">
+      <div class="search-ops"><label><input type="radio" name="op" value="" checked><span>All</span></label><label><input type="radio" name="op" value="renta"><span>Lease</span></label><label><input type="radio" name="op" value="venta"><span>Sale</span></label></div>
+      <div class="search-fields">
+        <div class="field"><label for="h-type">Property type</label><select id="h-type" name="clase"><option value="">All types</option><option value="nave">Industrial building</option><option value="terreno">Land</option><option value="comercial">Commercial asset</option></select></div>
+        <div class="field"><label for="h-state">State</label><select id="h-state" name="edo"><option value="">All states</option><option value="nl">Nuevo León</option><option value="mex">State of Mexico</option><option value="son">Sonora</option><option value="sin">Sinaloa</option><option value="jal">Jalisco</option><option value="bc">Baja California</option></select></div>
+        <div class="field"><label for="h-area">Size</label><select id="h-area" name="m2"><option value="">Any size</option><option value="a1">Under 1,000 m²</option><option value="a2">1,000 to 5,000 m²</option><option value="a3">5,000 to 20,000 m²</option><option value="a4">Over 20,000 m²</option></select></div>
+        <button type="submit" class="btn btn-solid">Search</button>
       </div>
-      <div>
-        <p class="font-serif text-3xl lg:text-4xl text-white">20<span class="text-gold-400">+</span></p>
-        <p class="mt-1 text-xs uppercase tracking-wider text-slate-400">Institutional clients</p>
-      </div>
-      <div>
-        <p class="font-serif text-3xl lg:text-4xl text-white">5</p>
-        <p class="mt-1 text-xs uppercase tracking-wider text-slate-400">Active industrial corridors</p>
-      </div>
-      <div>
-        <p class="font-serif text-3xl lg:text-4xl text-white">$12M<span class="text-gold-400"> USD</span></p>
-        <p class="mt-1 text-xs uppercase tracking-wider text-slate-400">In structured transactions</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ CLIENT LOGOS ============ -->
-<section id="clientes" class="py-16 border-t border-white/5">
-  <div class="max-w-7xl mx-auto px-6 lg:px-10">
-    <p class="text-center text-xs font-semibold tracking-[0.25em] uppercase text-slate-400 mb-10">
-      Companies we have worked with
-    </p>
-    <div class="grid grid-cols-3 sm:grid-cols-6 gap-8 items-center max-w-4xl mx-auto">
-      <div class="flex items-center justify-center h-14">
-        <span class="text-slate-400 text-sm font-semibold tracking-wide">COMEX</span>
-      </div>
-      <div class="flex items-center justify-center h-14">
-        <span class="text-slate-400 text-sm font-semibold tracking-wide">KFC</span>
-      </div>
-      <div class="flex items-center justify-center h-14">
-        <span class="text-slate-400 text-sm font-semibold tracking-wide">GRUMA</span>
-      </div>
-      <div class="flex items-center justify-center h-14">
-        <span class="text-slate-400 text-sm font-semibold tracking-wide">PAQUETEXPRESS</span>
-      </div>
-      <div class="flex items-center justify-center h-14">
-        <span class="text-slate-400 text-sm font-semibold tracking-wide">PKT1</span>
-      </div>
-      <div class="flex items-center justify-center h-14">
-        <span class="text-slate-400 text-sm font-semibold tracking-wide">MERCADOLIBRE</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ AUTHORITY / VALUE PROPOSITION ============ -->
-<section id="propiedades" class="py-24 lg:py-32 bg-navy-950 border-t border-white/5">
-  <div class="max-w-7xl mx-auto px-6 lg:px-10">
-    <div class="max-w-2xl mb-10">
-      <p class="text-gold-400 text-xs font-semibold tracking-[0.25em] uppercase mb-4">Portfolio</p>
-      <h2 class="font-serif text-3xl lg:text-4xl text-white leading-tight">Available Properties</h2>
-      <p class="mt-5 text-slate-300 leading-relaxed">Portfolio of industrial, commercial, and corporate assets we currently manage for our institutional clients.</p>
-      <p class="mt-5 text-sm text-slate-400">Browse by city: <a href="naves-industriales-guadalajara-en.html" class="text-gold-400 hover:text-gold-300">Guadalajara</a> · <a href="naves-industriales-san-luis-rio-colorado-en.html" class="text-gold-400 hover:text-gold-300">San Luis Río Colorado</a> · <a href="naves-industriales-nogales-sonora-en.html" class="text-gold-400 hover:text-gold-300">Nogales</a> · <a href="nave-industrial-clase-aaa-monterrey-en.html" class="text-gold-400 hover:text-gold-300">Monterrey</a> · <a href="naves-industriales-culiacan-en.html" class="text-gold-400 hover:text-gold-300">Culiacán</a></p>
-      <p class="mt-2 text-sm text-slate-400">Guides: <a href="naves-industriales-mexico-en.html" class="text-gold-400 hover:text-gold-300">Industrial buildings in Mexico</a> · <a href="terrenos-industriales-mexico-en.html" class="text-gold-400 hover:text-gold-300">Industrial land in Mexico</a></p>
-    </div>
-
-    <!-- Coverage map -->
-    <div class="grid lg:grid-cols-5 gap-8 mb-16 items-stretch">
-      <div class="lg:col-span-2 border border-white/10 rounded-sm p-8 flex flex-col justify-center bg-navy-900">
-        <h3 class="font-serif text-2xl text-white mb-3">National coverage</h3>
-        <p class="text-slate-300 text-sm leading-relaxed mb-6">Our active properties are located in Mexico's most strategic corridors — from the U.S. border to the Pacific coast.</p>
-        <a href="#propiedades-grid" class="inline-flex items-center gap-1 text-sm text-gold-400 hover:text-gold-300 font-medium">View all properties ↓</a>
-      </div>
-      <div class="lg:col-span-3">
-        <div id="properties-map" class="h-80 lg:h-full min-h-[360px] rounded-sm overflow-hidden border border-white/10"></div>
-      </div>
-    </div>
-
-    <!-- Filters -->
-    <div class="space-y-4 mb-12">
-      <div id="filtro-tipo" class="flex flex-wrap gap-2"></div>
-      <div id="filtro-corredor" class="flex flex-wrap gap-2"></div>
-    </div>
-
-    <p id="propiedades-count" class="text-sm text-slate-400 mb-6"></p>
-
-    <div id="propiedades-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
-
-    <p id="propiedades-empty" class="hidden text-center text-slate-400 py-16 border border-dashed border-white/10 rounded-sm">
-      No properties match that filter.
-    </p>
-
-    <div class="mt-16 text-center border-t border-white/10 pt-12">
-      <p class="text-slate-300 mb-5">Can't find what you're looking for? We have additional off-market inventory.</p>
-      <a href="#contacto" class="inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-400 text-navy-950 font-semibold px-7 py-4 rounded-sm transition-colors">
-        Request the Full Portfolio
-      </a>
-    </div>
-  </div>
-</section>
-
-<section id="autoridad" class="py-24 lg:py-32 border-t border-white/5">
-  <div class="max-w-7xl mx-auto px-6 lg:px-10">
-    <div class="max-w-2xl mb-16">
-      <p class="text-gold-400 text-xs font-semibold tracking-[0.25em] uppercase mb-4">Why Klarock</p>
-      <h2 class="font-serif text-3xl lg:text-4xl text-white leading-tight">
-        The gateway for multinationals entering Mexico
-      </h2>
-    </div>
-
-    <div class="max-w-3xl">
-      <span aria-hidden="true" class="font-serif text-6xl text-gold-400/40 leading-none">&ldquo;</span>
-      <p class="font-serif text-xl lg:text-2xl text-white leading-relaxed -mt-6">
-        We believe that managing industrial and commercial assets at this scale takes more than closing transactions. That's why every mandate is built on thorough due diligence and secure investment structures — legal security isn't negotiable when nine-figure operations are on the line.
-      </p>
-      <p class="mt-6 text-slate-300 leading-relaxed">
-        It's also why we maintain a network of developers and funds that gives us access to assets that never reach the open market: the inventory that actually moves the needle is rarely sitting on a public listing site. And it's why we understand the difference between light manufacturing, heavy manufacturing, and logistics — each demands something different from a site, and getting it wrong costs months of lost operation.
-      </p>
-      <p class="mt-6 text-slate-300 leading-relaxed">
-        In the end, it comes down to one idea: from site selection to asset management in operation, one team is accountable for the entire outcome. We don't split responsibility across vendors — we own it, start to finish.
-      </p>
-    </div>
-  </div>
-</section>
-
-<!-- ============ HOW WE WORK ============ -->
-<section class="py-24 lg:py-32 bg-navy-950 border-t border-white/5">
-  <div class="max-w-7xl mx-auto px-6 lg:px-10">
-    <div class="max-w-2xl mb-16">
-      <p class="text-gold-400 text-xs font-semibold tracking-[0.25em] uppercase mb-4">How We Work</p>
-      <h2 class="font-serif text-3xl lg:text-4xl text-white leading-tight">
-        From the first call to operations underway
-      </h2>
-    </div>
-    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-      <div>
-        <span class="text-gold-400 font-serif text-3xl">01</span>
-        <h3 class="text-white font-semibold text-lg mt-4 mb-2">Diagnosis</h3>
-        <p class="text-sm text-slate-400 leading-relaxed">We listen to your operation, your timeline, and your constraints before proposing anything. A managing partner reviews every request personally.</p>
-      </div>
-      <div>
-        <span class="text-gold-400 font-serif text-3xl">02</span>
-        <h3 class="text-white font-semibold text-lg mt-4 mb-2">Strategy</h3>
-        <p class="text-sm text-slate-400 leading-relaxed">We design the path: management, sale, or site advisory — or a combination of the three, based on what your operation actually needs.</p>
-      </div>
-      <div>
-        <span class="text-gold-400 font-serif text-3xl">03</span>
-        <h3 class="text-white font-semibold text-lg mt-4 mb-2">Execution</h3>
-        <p class="text-sm text-slate-400 leading-relaxed">One team executes end to end, without handing your operation off between different vendors at each stage.</p>
-      </div>
-      <div>
-        <span class="text-gold-400 font-serif text-3xl">04</span>
-        <h3 class="text-white font-semibold text-lg mt-4 mb-2">Ongoing Management</h3>
-        <p class="text-sm text-slate-400 leading-relaxed">The relationship doesn't end at closing. We keep managing, reporting, and optimizing for as long as the asset is in operation.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ SERVICES (3 PILLARS) ============ -->
-<section id="servicios" class="py-24 lg:py-32 bg-navy-950 border-t border-white/5">
-  <div class="max-w-7xl mx-auto px-6 lg:px-10">
-    <div class="max-w-2xl mb-16">
-      <p class="text-gold-400 text-xs font-semibold tracking-[0.25em] uppercase mb-4">Services</p>
-      <h2 class="font-serif text-3xl lg:text-4xl text-white leading-tight">
-        Three disciplines, one standard of execution
-      </h2>
-      <p class="mt-4 text-sm text-slate-400">Sectors we serve: <span class="text-slate-300">Industrial · Office · Retail · Mixed-use · Land</span></p>
-    </div>
-
-    <div class="grid lg:grid-cols-3 gap-px bg-white/10">
-      <!-- Pillar 1 -->
-      <div class="bg-navy-950 p-9 flex flex-col">
-        <span class="text-gold-400 font-serif text-3xl mb-6">01</span>
-        <h3 class="text-white text-xl font-semibold mb-3">Corporate Portfolio Management</h3>
-        <p class="text-slate-400 text-sm leading-relaxed mb-6">Comprehensive management of industrial and corporate portfolios for Mexico's largest operations, under a single mandate.</p>
-        <ul class="space-y-3 text-sm text-slate-300 mt-auto">
-          <li class="flex gap-3"><span class="text-gold-400">—</span>Multi-site management for national portfolios</li>
-          <li class="flex gap-3"><span class="text-gold-400">—</span>Institutional-grade financial and operational reporting</li>
-          <li class="flex gap-3"><span class="text-gold-400">—</span>Cost optimization and service contract management</li>
-          <li class="flex gap-3"><span class="text-gold-400">—</span>Ongoing regulatory, environmental, and safety compliance</li>
-        </ul>
-        <a href="servicio-administracion-portafolios-en.html" class="mt-6 inline-flex items-center gap-1 text-sm text-gold-400 hover:text-gold-300 font-medium">Learn more →</a>
-      </div>
-      <!-- Pillar 2 -->
-      <div class="bg-navy-950 p-9 flex flex-col">
-        <span class="text-gold-400 font-serif text-3xl mb-6">02</span>
-        <h3 class="text-white text-xl font-semibold mb-3">Sale & Marketing of Large-Scale Properties</h3>
-        <p class="text-slate-400 text-sm leading-relaxed mb-6">Industrial buildings, commercial assets, and Class AAA corporate properties, handled with the sophistication large-scale transactions demand.</p>
-        <ul class="space-y-3 text-sm text-slate-300 mt-auto">
-          <li class="flex gap-3"><span class="text-gold-400">—</span>Large-format industrial buildings and logistics parks</li>
-          <li class="flex gap-3"><span class="text-gold-400">—</span>Industrial land in strategic corridors</li>
-          <li class="flex gap-3"><span class="text-gold-400">—</span>Commercial assets: retail centers and mixed-use developments</li>
-          <li class="flex gap-3"><span class="text-gold-400">—</span>Class AAA corporate offices</li>
-          <li class="flex gap-3"><span class="text-gold-400">—</span>Sale-leaseback structuring and investment schemes</li>
-          <li class="flex gap-3"><span class="text-gold-400">—</span>We develop your project to spec (build to suit)</li>
-        </ul>
-        <a href="servicio-venta-inmuebles-en.html" class="mt-6 inline-flex items-center gap-1 text-sm text-gold-400 hover:text-gold-300 font-medium">Learn more →</a>
-      </div>
-      <!-- Pillar 3 -->
-      <div class="bg-navy-950 p-9 flex flex-col">
-        <span class="text-gold-400 font-serif text-3xl mb-6">03</span>
-        <h3 class="text-white text-xl font-semibold mb-3">Site Selection & Expansion Advisory</h3>
-        <p class="text-slate-400 text-sm leading-relaxed mb-6">We accompany global companies from the decision to establish in Mexico through full operation of their site.</p>
-        <ul class="space-y-3 text-sm text-slate-300 mt-auto">
-          <li class="flex gap-3"><span class="text-gold-400">—</span>Site selection and comparative analysis</li>
-          <li class="flex gap-3"><span class="text-gold-400">—</span>Feasibility assessments: land use, utility feasibility, and regulations</li>
-          <li class="flex gap-3"><span class="text-gold-400">—</span>Regulatory navigation, permitting, and applicable compliance</li>
-          <li class="flex gap-3"><span class="text-gold-400">—</span>Coordination with state governments and investment incentives</li>
-          <li class="flex gap-3"><span class="text-gold-400">—</span>Expansion management and operational scale-up</li>
-        </ul>
-        <a href="servicio-asesoria-industrial-en.html" class="mt-6 inline-flex items-center gap-1 text-sm text-gold-400 hover:text-gold-300 font-medium">Learn more →</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ PROPERTIES / LISTING ============ -->
-<!-- ============ MARKETS / CORRIDORS ============ -->
-<section id="mercados" class="py-24 lg:py-32 border-t border-white/5">
-  <div class="max-w-7xl mx-auto px-6 lg:px-10">
-    <div class="max-w-2xl mb-16">
-      <p class="text-gold-400 text-xs font-semibold tracking-[0.25em] uppercase mb-4">Market</p>
-      <h2 class="font-serif text-3xl lg:text-4xl text-white leading-tight">
-        Presence across the corridors driving Mexico
-      </h2>
-      <p class="mt-5 text-slate-300 leading-relaxed">
-        From the border to the Bajío, we understand what each region demands from a world-class commercial or industrial operation.
-      </p>
-    </div>
-
-    <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-6">
-      <div class="border border-white/10 rounded-sm p-7 card-hover">
-        <p class="text-xs uppercase tracking-widest text-gold-400 mb-3">Corridor</p>
-        <h3 class="text-white font-semibold text-lg mb-2">Border</h3>
-        <p class="text-sm text-slate-400 leading-relaxed mb-4">Tijuana · Juárez · Reynosa · Nuevo Laredo</p>
-        <p class="text-sm text-slate-400 leading-relaxed">Export manufacturing, nearshoring, and IMMEX operations with direct access to the U.S. market.</p>
-      </div>
-      <div class="border border-white/10 rounded-sm p-7 card-hover">
-        <p class="text-xs uppercase tracking-widest text-gold-400 mb-3">Corridor</p>
-        <h3 class="text-white font-semibold text-lg mb-2">North</h3>
-        <p class="text-sm text-slate-400 leading-relaxed mb-4">Monterrey · Saltillo · Chihuahua</p>
-        <p class="text-sm text-slate-400 leading-relaxed">Heavy manufacturing, automotive, and consolidated industrial clusters with top-tier infrastructure.</p>
-      </div>
-      <div class="border border-white/10 rounded-sm p-7 card-hover">
-        <p class="text-xs uppercase tracking-widest text-gold-400 mb-3">Corridor</p>
-        <h3 class="text-white font-semibold text-lg mb-2">Bajío</h3>
-        <p class="text-sm text-slate-400 leading-relaxed mb-4">Querétaro · Guanajuato · San Luis Potosí · Aguascalientes</p>
-        <p class="text-sm text-slate-400 leading-relaxed">Automotive, aerospace, and advanced manufacturing, backed by the country's best-positioned skilled workforce.</p>
-      </div>
-      <div class="border border-white/10 rounded-sm p-7 card-hover">
-        <p class="text-xs uppercase tracking-widest text-gold-400 mb-3">Corridor</p>
-        <h3 class="text-white font-semibold text-lg mb-2">Central</h3>
-        <p class="text-sm text-slate-400 leading-relaxed mb-4">CDMX · State of Mexico · Puebla</p>
-        <p class="text-sm text-slate-400 leading-relaxed">Distribution, last-mile logistics, and corporate headquarters for operations focused on the domestic market.</p>
-      </div>
-      <div class="border border-white/10 rounded-sm p-7 card-hover">
-        <p class="text-xs uppercase tracking-widest text-gold-400 mb-3">Corridor</p>
-        <h3 class="text-white font-semibold text-lg mb-2">Pacific</h3>
-        <p class="text-sm text-slate-400 leading-relaxed mb-4">Guadalajara · Hermosillo · Culiacán · Mazatlán · Los Mochis · Manzanillo · Colima · Lázaro Cárdenas (Michoacán) · La Paz · Los Cabos</p>
-        <p class="text-sm text-slate-400 leading-relaxed">Advanced manufacturing, technology, agribusiness, and port logistics along the entire Pacific coast, from Sonora to Baja California Sur.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ METRICS / CREDIBILITY ============ -->
-<section id="metricas" class="py-24 lg:py-32 bg-navy-950 border-t border-white/5">
-  <div class="max-w-7xl mx-auto px-6 lg:px-10">
-    <div class="grid lg:grid-cols-2 gap-16 items-center">
-      <div>
-        <p class="text-gold-400 text-xs font-semibold tracking-[0.25em] uppercase mb-4">Results</p>
-        <h2 class="font-serif text-3xl lg:text-4xl text-white leading-tight mb-6">
-          Over a decade structuring Mexico's corporate real estate
-        </h2>
-        <p class="text-slate-300 leading-relaxed">
-          Every square meter we manage and every transaction we close is backed by a team that has operated on the side of the investor, the developer, and the government — the edge that translates into faster, safer decisions for our clients.
-        </p>
-      </div>
-      <div class="border border-white/10 rounded-sm p-10 lg:p-12 flex flex-col items-start justify-center">
-        <p class="font-serif text-6xl lg:text-7xl text-white leading-none">12<span class="text-gold-400">+</span></p>
-        <p class="mt-4 text-sm uppercase tracking-wider text-slate-400">Years structuring corporate real estate in Mexico</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ CONTACT FORM ============ -->
-<section id="contacto" class="py-24 lg:py-32 border-t border-white/5">
-  <div class="max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-2 gap-16">
-    <div>
-      <p class="text-gold-400 text-xs font-semibold tracking-[0.25em] uppercase mb-4">Contact</p>
-      <h2 class="font-serif text-3xl lg:text-4xl text-white leading-tight mb-6">
-        Connect with a Managing Partner
-      </h2>
-      <p class="text-slate-300 leading-relaxed mb-8">
-        Tell us about your operation. A Klarock managing partner will review your request and contact you within 24 business hours.
-      </p>
-      <ul class="space-y-4 text-sm text-slate-300">
-        <li class="flex gap-3 items-start"><span class="text-gold-400 mt-0.5">✓</span>Direct response from a partner, not a call center</li>
-        <li class="flex gap-3 items-start"><span class="text-gold-400 mt-0.5">✓</span>Full confidentiality on your operation and data</li>
-        <li class="flex gap-3 items-start"><span class="text-gold-400 mt-0.5">✓</span>Free preliminary assessment</li>
-      </ul>
-    </div>
-
-    <form id="contact-form" class="bg-navy-950 border border-white/10 rounded-sm p-8 space-y-5">
-      <input type="hidden" name="_subject" value="New inquiry from klarock.mx">
-      <input type="hidden" id="field-property-id" name="property_id" value="">
-      <input type="hidden" id="field-property-name" name="property_name" value="">
-      <input type="hidden" id="field-property-url" name="property_url" value="">
-      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
-      <div class="grid sm:grid-cols-2 gap-5">
-        <div>
-          <label for="f-nombre" class="block text-xs uppercase tracking-wider text-slate-400 mb-2">Full Name</label>
-          <input type="text" name="nombre" id="f-nombre" autocomplete="name" required class="w-full bg-navy-900 border border-white/10 rounded-sm px-4 py-3 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-gold-400" placeholder="First and last name">
-        </div>
-        <div>
-          <label for="f-cargo" class="block text-xs uppercase tracking-wider text-slate-400 mb-2">Title</label>
-          <input type="text" name="cargo" id="f-cargo" autocomplete="organization-title" class="w-full bg-navy-900 border border-white/10 rounded-sm px-4 py-3 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-gold-400" placeholder="e.g. Director of Expansion">
-        </div>
-      </div>
-      <div>
-        <label for="f-empresa" class="block text-xs uppercase tracking-wider text-slate-400 mb-2">Company</label>
-        <input type="text" name="empresa" id="f-empresa" autocomplete="organization" required class="w-full bg-navy-900 border border-white/10 rounded-sm px-4 py-3 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-gold-400" placeholder="Company name">
-      </div>
-      <div class="grid sm:grid-cols-2 gap-5">
-        <div>
-          <label for="f-correo" class="block text-xs uppercase tracking-wider text-slate-400 mb-2">Corporate Email</label>
-          <input type="email" name="correo" id="f-correo" autocomplete="email" required class="w-full bg-navy-900 border border-white/10 rounded-sm px-4 py-3 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-gold-400" placeholder="name@company.com">
-        </div>
-        <div>
-          <label for="f-telefono" class="block text-xs uppercase tracking-wider text-slate-400 mb-2">Phone</label>
-          <input type="tel" name="telefono" id="f-telefono" autocomplete="tel" class="w-full bg-navy-900 border border-white/10 rounded-sm px-4 py-3 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-gold-400" placeholder="+52 ...">
-        </div>
-      </div>
-      <div>
-        <label for="f-necesidad" class="block text-xs uppercase tracking-wider text-slate-400 mb-2">Type of Need</label>
-        <select name="necesidad" id="f-necesidad" required class="w-full bg-navy-900 border border-white/10 rounded-sm px-4 py-3 text-sm text-white focus:outline-none focus:border-gold-400">
-          <option value="">Select an option…</option>
-          <option>Portfolio Management</option>
-          <option>Property Sale or Acquisition</option>
-          <option>Site Selection & Expansion Advisory</option>
-          <option>Other</option>
-        </select>
-      </div>
-      <div>
-        <label for="f-mensaje" class="block text-xs uppercase tracking-wider text-slate-400 mb-2">Project Details</label>
-        <textarea name="mensaje" id="f-mensaje" rows="4" class="w-full bg-navy-900 border border-white/10 rounded-sm px-4 py-3 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-gold-400" placeholder="Briefly tell us about your operation or need…"></textarea>
-      </div>
-      <label class="flex items-start gap-3 text-xs text-slate-300 leading-relaxed cursor-pointer"><input type="checkbox" name="comunicaciones" value="Sí" class="mt-0.5 h-4 w-4 shrink-0 accent-[#c19a3f]"><span>I would like to receive Klarock market analysis and inventory updates (optional).</span></label>
-      <button id="contact-submit" type="submit" class="w-full bg-gold-500 hover:bg-gold-400 text-navy-950 font-semibold px-7 py-4 rounded-sm transition-colors">
-        Connect with a Managing Partner
-      </button>
-      <p id="contact-error" role="alert" class="hidden text-xs text-red-400 text-center">There was a problem sending your request. Please try again in a few minutes.</p>
-      <p class="text-xs text-slate-400 text-center">Your information is handled under strict confidentiality. Your data will be processed by Oscar Arturo Kuroda Larrinaga (Klarock Corporate Real Estate) to handle and follow up on your request. See the full <a href="aviso-privacidad-en.html" class="underline hover:text-gold-400">Privacy Notice</a>, where you can also exercise your ARCO rights.</p>
     </form>
-    <div id="contact-success" role="status" class="hidden bg-navy-950 border border-gold-400/40 rounded-sm p-8 text-center">
-      <p class="text-gold-400 text-2xl mb-3">✓</p>
-      <h3 class="text-white text-xl font-semibold mb-2">Request sent</h3>
-      <p class="text-slate-300 text-sm">Thank you. A Klarock managing partner will review your request and contact you within 24 business hours.</p>
-    </div>
+    <div class="hero-foot"><nav aria-label="By city:"><span>By city:</span><a href="#propiedades" data-city="nl">Monterrey</a><a href="#propiedades" data-city="jal">Guadalajara</a><a href="#propiedades" data-city="mex">Lerma</a><a href="#propiedades" data-city="son">San Luis Río Colorado</a><a href="#propiedades" data-city="sin">Culiacán</a><a href="#propiedades" data-city="bc">Tijuana</a></nav><span>Pictured: Ciénega de Flores, Nuevo León</span></div>
   </div>
 </section>
-
-<!-- ============ FOOTER ============ -->
-</main>
-
-<footer class="bg-navy-950 border-t border-white/10 pt-20 pb-8">
-  <div class="max-w-7xl mx-auto px-6 lg:px-10">
-    <div class="grid lg:grid-cols-4 gap-12 pb-16 border-b border-white/10">
-      <div class="lg:col-span-2">
-        <img src="assets/images/logo.svg" alt="Klarock Corporate Real Estate" class="h-11 w-auto mb-5" onerror="this.style.display='none'">
-        <p class="text-sm text-slate-400 leading-relaxed max-w-sm">
-          Corporate and industrial real estate for the operations building Mexico's economic future.
-        </p>
-      </div>
-      <div>
-        <h4 class="text-white text-sm font-semibold mb-4">Services</h4>
-        <ul class="space-y-3 text-sm text-slate-400">
-          <li><a href="#servicios" class="hover:text-gold-400">Portfolio Management</a></li>
-          <li><a href="#servicios" class="hover:text-gold-400">Large-Scale Property Sales</a></li>
-          <li><a href="#servicios" class="hover:text-gold-400">Industrial Advisory</a></li>
-          <li><a href="naves-industriales-mexico-en.html" class="hover:text-gold-400">Industrial buildings in Mexico</a></li>
-          <li><a href="terrenos-industriales-mexico-en.html" class="hover:text-gold-400">Industrial land in Mexico</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4 class="text-white text-sm font-semibold mb-4">Company</h4>
-        <ul class="space-y-3 text-sm text-slate-400">
-          <li><a href="#autoridad" class="hover:text-gold-400">Why Klarock</a></li>
-          <li><a href="#mercados" class="hover:text-gold-400">Markets</a></li>
-          <li><a href="#contacto" class="hover:text-gold-400">Contact</a></li>
-          <li><a href="https://www.linkedin.com/company/grgrealty" target="_blank" rel="noopener noreferrer me" class="hover:text-gold-400">LinkedIn</a></li>
-          <li><a href="https://www.youtube.com/@Klarockmedia" target="_blank" rel="noopener noreferrer me" class="hover:text-gold-400">YouTube</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-400">
-      <p>© 2026 Klarock Corporate Real Estate. All rights reserved.</p>
-      <div class="flex gap-6">
-        <a href="aviso-privacidad-en.html" class="hover:text-gold-400">Privacy Notice</a>
-        <a href="terminos-y-condiciones-en.html" class="hover:text-gold-400">Terms & Conditions</a>
-      </div>
-    </div>
+<section class="figures"><div class="wrap"><dl><div><dt>12+ years</dt><dd>in corporate real estate</dd></div><div><dt>100,000+ m²</dt><dd>sold and developed</dd></div><div><dt>20+</dt><dd>institutional clients</dd></div><div><dt>US$12 million</dt><dd>in structured transactions</dd></div></dl></div></section>
+<section id="propiedades" class="sec band"><div class="wrap">
+  <div class="sec-head"><div><h2>Available properties</h2><p>Properties we handle today. If you do not see what you need, ask: part of our inventory is not published.</p></div></div>
+  <div class="filters">
+    <div class="seg" role="group"><button type="button" data-op="" aria-pressed="true">All</button><button type="button" data-op="renta" aria-pressed="false">Lease</button><button type="button" data-op="venta" aria-pressed="false">Sale</button></div>
+    <div class="field"><label for="f-type">Property type</label><select id="f-type" data-filter="type"><option value="">All types</option><option value="nave">Industrial building</option><option value="terreno">Land</option><option value="comercial">Commercial asset</option></select></div>
+    <div class="field"><label for="f-state">State</label><select id="f-state" data-filter="state"><option value="">All states</option><option value="nl">Nuevo León</option><option value="mex">State of Mexico</option><option value="son">Sonora</option><option value="sin">Sinaloa</option><option value="jal">Jalisco</option><option value="bc">Baja California</option></select></div>
+    <div class="field"><label for="f-area">Size</label><select id="f-area" data-filter="area"><option value="">Any size</option><option value="a1">Under 1,000 m²</option><option value="a2">1,000 to 5,000 m²</option><option value="a3">5,000 to 20,000 m²</option><option value="a4">Over 20,000 m²</option></select></div>
+    <div class="field"><label for="f-sort">Sort by</label><select id="f-sort" data-filter="sort"><option value="rank">Featured</option><option value="big">Largest first</option><option value="small">Smallest first</option></select></div>
   </div>
-</footer>
-
-<script>
-  // Hero: el video solo se descarga en pantallas amplias, sin ahorro de datos y sin "reducir movimiento"; en celular queda la imagen de portada
-  (function () {
-    var v = document.querySelector('video[data-hero]');
-    if (!v) return;
-    var s = v.querySelector('source[data-src]');
-    if (!s) return;
-    var save = navigator.connection && navigator.connection.saveData;
-    var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var wide = window.matchMedia('(min-width: 768px)').matches;
-    if (!wide || save || calm) return;
-    s.src = s.getAttribute('data-src');
-    v.load();
-    var p = v.play(); if (p && p.catch) p.catch(function () {});
-  })();
-</script>
+  <div class="results-bar"><p id="propiedades-count" aria-live="polite"></p><div class="tools"><button type="button" id="filtros-limpiar">Clear filters</button><button type="button" id="ver-mapa" aria-pressed="false">Show map</button></div></div>
+  <div class="explorer">
+    <div><div id="propiedades-grid"></div><p id="propiedades-empty" hidden>We have nothing published with that combination. <a class="lnk" href="#contacto">Tell us what you need</a></p><p style="margin-top:22px">Guides: <a class="lnk" href="naves-industriales-mexico-en.html">industrial buildings</a> and <a class="lnk" href="terrenos-industriales-mexico-en.html">industrial land</a> in Mexico.</p></div>
+    <div class="map-col"><div id="properties-map" role="region" aria-label="Property map"></div></div>
+  </div>
+</div></section>
+<section id="servicios" class="sec"><div class="wrap"><div class="sec-head"><div><h2>Services</h2><p>One team from the search to the management of the property.</p></div></div><div class="tiles"><article class="tile"><img src="assets/images/web/edificio1-san-luis-rio-colorado-exterior-1-900.webp" srcset="assets/images/web/edificio1-san-luis-rio-colorado-exterior-1-640.webp 640w, assets/images/web/edificio1-san-luis-rio-colorado-exterior-1-900.webp 900w" sizes="(min-width:640px) 31vw, 92vw" alt="Industrial building in San Luis Río Colorado" loading="lazy" decoding="async"><div><h3>Sales and leasing</h3><p>Buildings and logistics parks, land, retail centers and offices. Sale-leasebacks and build-to-suit developments.</p><a class="more" href="servicio-venta-inmuebles-en.html">How we sell and lease</a></div></article><article class="tile"><img src="assets/images/web/terreno-38-hectareas-tijuana-rosarito-aerial-poligono-900.webp" srcset="assets/images/web/terreno-38-hectareas-tijuana-rosarito-aerial-poligono-640.webp 640w, assets/images/web/terreno-38-hectareas-tijuana-rosarito-aerial-poligono-900.webp 900w" sizes="(min-width:640px) 31vw, 92vw" alt="Outline of a 38-hectare site in Tijuana" loading="lazy" decoding="async"><div><h3>Site selection and expansion</h3><p>We compare locations and check land use, utilities and permits before you sign.</p><a class="more" href="servicio-asesoria-industrial-en.html">How we choose a site</a></div></article><article class="tile"><img src="assets/images/web/nogales-san-ramon-nave-12-exterior-900.webp" srcset="assets/images/web/nogales-san-ramon-nave-12-exterior-640.webp 640w, assets/images/web/nogales-san-ramon-nave-12-exterior-900.webp 900w" sizes="(min-width:640px) 31vw, 92vw" alt="Building in the San Ramón industrial park, Nogales" loading="lazy" decoding="async"><div><h3>Portfolio management</h3><p>Financial and operating reports, service contracts, cost control and regulatory compliance.</p><a class="more" href="servicio-administracion-portafolios-en.html">What it includes</a></div></article></div></div></section>
+<section id="investigacion" class="sec band"><div class="wrap">
+  <div class="sec-head"><div><h2>Market research</h2><p>Sourced figures and analysis we publish about the Mexican market.</p></div><a class="more" href="blog-en.html">All publications</a></div>
+  <div class="research">
+    <article class="report"><h3>National real estate market, November 2026</h3><dl><div><dt>5.5% – 6.28%</dt><dd>National industrial vacancy, Q3 2026 (two sources)</dd></div><div><dt>1.3 M m²</dt><dd>Industrial gross absorption, Q3 2026</dd></div><div><dt>+7.31%</dt><dd>Housing prices, year on year, Q2 2026</dd></div></dl><a class="btn btn-gold" href="reporte-mercado-inmobiliario-nacional-noviembre-2026.html">Open the interactive report (Spanish)</a></article>
+    <ul class="articles"><li><a href="blog-cohousing-coliving-senior-living-en.html"><small>Housing · 2026-11-25</small><strong>Cohousing, coliving and senior living: three models that are not the same</strong></a></li><li><a href="blog-data-centers-mexico-energia-agua-tierra-en.html"><small>Technology · 2026-11-14</small><strong>Data Centers in Mexico: The Project Is Decided Before the Building</strong></a></li><li><a href="blog-frontera-industrial-valle-de-mexico-zmvm-en.html"><small>Industrial · 2026-11-02</small><strong>The Next Industrial Frontier in the Valley of Mexico: The Market Moved Before the Map</strong></a></li></ul>
+  </div>
+</div></section>
+<section id="como-trabajamos" class="sec"><div class="wrap">
+  <div class="split"><div class="prose"><h2>How we work</h2><p>Before proposing anything we ask what you will operate, by what date and under what limits. A light manufacturing building does not need the same things as a heavy manufacturing or logistics one.</p><p>We review the property's documents (due diligence) before you commit money. We have worked on the investor's, the developer's and the government's side.</p><p>The same team runs the transaction from start to finish and, if you need it, keeps managing the property.</p></div>
+  <figure><img src="assets/images/web/cardenal-culiacan-aerial-1-1400.webp" srcset="assets/images/web/cardenal-culiacan-aerial-1-640.webp 640w, assets/images/web/cardenal-culiacan-aerial-1-1400.webp 1400w" sizes="(min-width:960px) 46vw, 92vw" alt="Aerial view of the El Cardenal building in Culiacán" loading="lazy" decoding="async"><figcaption>El Cardenal building, Culiacán, Sinaloa.</figcaption></figure></div>
+  <p class="clients">We have worked with <strong>Comex, KFC, Gruma, Paquetexpress, PKT1 and Mercado Libre</strong>.</p>
+</div></section>
+<section id="mercados" class="sec band"><div class="wrap"><div class="sec-head"><h2>Where we work</h2></div><div class="tbl-scroll"><table class="markets" style="min-width:640px"><thead><tr><th scope='col'>Region</th><th scope='col'>Cities</th><th scope='col'>Typical operations</th></tr></thead><tbody><tr><th scope='row'>Border</th><td>Tijuana, Juárez, Reynosa, Nuevo Laredo</td><td>Export manufacturing, nearshoring and IMMEX.</td></tr><tr><th scope='row'>North</th><td>Monterrey, Saltillo, Chihuahua</td><td>Heavy manufacturing, automotive and established clusters.</td></tr><tr><th scope='row'>Bajío</th><td>Querétaro, Guanajuato, San Luis Potosí, Aguascalientes</td><td>Automotive, aerospace and advanced manufacturing.</td></tr><tr><th scope='row'>Central</th><td>Mexico City, State of Mexico, Puebla</td><td>Distribution, last mile and corporate headquarters.</td></tr><tr><th scope='row'>Pacific</th><td>Guadalajara, Hermosillo, Culiacán, Mazatlán, Los Mochis, Manzanillo, Colima, Lázaro Cárdenas, La Paz, Los Cabos</td><td>Technology, agribusiness and port logistics.</td></tr></tbody></table></div></div></section>
+<section id="contacto" class="contact"><div class="wrap grid">
+  <div><h2>Tell us what you are looking for</h2><p class="lead">A Klarock partner reads your message and contacts you within 24 business hours. The first review is free and what you tell us is confidential.</p><a class="tel" href="tel:+526681894960">+52 668 189 4960</a><a class="wa" href="https://wa.me/526681894960" target="_blank" rel="noopener noreferrer">Message us on WhatsApp</a></div>
+  <div class="card-form">
+    <form id="contact-form" class="form">
+      <input type="hidden" name="_subject" value="New inquiry from klarock.mx">
+<input type="hidden" id="field-property-id" name="property_id" value="">
+<input type="hidden" id="field-property-name" name="property_name" value="">
+<input type="hidden" id="field-property-url" name="property_url" value="">
+<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+      <div class="two"><div><label class="f" for="f-nombre">Name</label><input type="text" name="nombre" id="f-nombre" autocomplete="name" required></div><div><label class="f" for="f-empresa">Company</label><input type="text" name="empresa" id="f-empresa" autocomplete="organization" required></div></div>
+      <div class="two"><div><label class="f" for="f-correo">Email</label><input type="email" name="correo" id="f-correo" autocomplete="email" required></div><div><label class="f" for="f-telefono">Phone</label><input type="tel" name="telefono" id="f-telefono" autocomplete="tel"></div></div>
+      <div class="two"><div><label class="f" for="f-cargo">Job title (optional)</label><input type="text" name="cargo" id="f-cargo" autocomplete="organization-title"></div><div><label class="f" for="f-necesidad">What do you need?</label><select name="necesidad" id="f-necesidad" required><option value="">Choose an option</option><option>Portfolio Management</option><option>Property Sale or Acquisition</option><option>Site Selection & Expansion Advisory</option><option>Other</option></select></div></div>
+      <div><label class="f" for="f-mensaje">Tell us: city, size, date</label><textarea name="mensaje" id="f-mensaje" rows="4"></textarea></div>
+      <label class="check"><input type="checkbox" name="comunicaciones" value="Sí"><span>I would like to receive inventory and market updates (optional).</span></label>
+      <button id="contact-submit" type="submit" class="btn btn-solid">Send message</button>
+      <p id="contact-error" role="alert" class="err" hidden>Your message could not be sent. Try again in a few minutes or call +52 668 189 4960.</p>
+      <p class="legal">Your data will be processed by Oscar Arturo Kuroda Larrinaga (Klarock Corporate Real Estate) to handle and follow up on your request. See the full <a href="aviso-privacidad-en.html" class="lnk">Privacy Notice</a>, where you can also exercise your ARCO rights.</p>
+    </form>
+    <div id="contact-success" role="status" hidden><h3>We got your message</h3><p style="margin-top:10px">A Klarock partner will contact you within 24 business hours.</p></div>
+  </div>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="foot-grid"><div><img src="assets/images/logo.svg" alt="Klarock Corporate Real Estate" width="130" height="40"><p>Industrial and commercial real estate in Mexico.</p><p><a href="tel:+526681894960">+52 668 189 4960</a></p></div><div><h4>By city</h4><ul><li><a href="nave-industrial-clase-aaa-monterrey-en.html">Monterrey</a></li><li><a href="naves-industriales-guadalajara-en.html">Guadalajara</a></li><li><a href="naves-industriales-culiacan-en.html">Culiacán</a></li><li><a href="naves-industriales-nogales-sonora-en.html">Nogales</a></li><li><a href="naves-industriales-san-luis-rio-colorado-en.html">San Luis Río Colorado</a></li></ul></div><div><h4>Services</h4><ul><li><a href="servicio-venta-inmuebles-en.html">Sales and leasing</a></li><li><a href="servicio-asesoria-industrial-en.html">Site selection</a></li><li><a href="servicio-administracion-portafolios-en.html">Portfolio management</a></li><li><a href="naves-industriales-mexico-en.html">Industrial buildings in Mexico</a></li><li><a href="terrenos-industriales-mexico-en.html">Industrial land in Mexico</a></li></ul></div><div><h4>Klarock</h4><ul><li><a href="#como-trabajamos">How we work</a></li><li><a href="blog-en.html">Blog</a></li><li><a href="#contacto">Contact</a></li><li><a href="https://www.linkedin.com/company/grgrealty" target="_blank" rel="noopener noreferrer me">LinkedIn</a></li><li><a href="https://www.youtube.com/@Klarockmedia" target="_blank" rel="noopener noreferrer me">YouTube</a></li></ul></div></div>
+  <div class="foot-base"><p>© 2026 Klarock Corporate Real Estate.</p><p><a href="aviso-privacidad-en.html">Privacy Notice</a> <a href="terminos-y-condiciones-en.html">Terms and Conditions</a></p></div>
+</div></footer>
+<script type="application/json" id="kl-i18n">{"area": "Size", "kind": "Type", "op": {"renta": "For lease", "venta": "For sale", "consultar": "Price on request"}, "count_all": "{t} properties", "count_some": "{n} of {t} properties", "park_title": "{n} buildings in Guadalajara parks", "park_media": "units for lease", "park_where": "Zapopan and Tonalá, Jalisco", "park_open": "See the units", "unit": "Unit", "park": "Park", "town": "Town", "built": "Built area", "map_show": "Show map", "map_hide": "Hide map", "prefill": "Hello, I would like information and availability for {name} (ID: {id}, Location: {where}).", "lang": "en", "types": {"nave": "Industrial building", "terreno": "Land", "comercial": "Commercial asset", "oficina": "Office"}, "send": "Send message", "sending": "Sending…"}</script>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-<script>
-  // Nav background on scroll
-  const nav = document.getElementById('site-nav');
-  window.addEventListener('scroll', () => {
-    if (window.scrollY > 20) {
-      nav.classList.add('bg-navy-950/95','nav-blur','border-white/10');
-    } else {
-      nav.classList.remove('bg-navy-950/95','nav-blur','border-white/10');
-    }
-  });
-
-  // Mobile menu toggle
-  const menuBtn = document.getElementById('menu-btn');
-  const mobileMenu = document.getElementById('mobile-menu');
-  menuBtn.addEventListener('click', () => {
-    mobileMenu.classList.toggle('hidden');
-    menuBtn.setAttribute('aria-expanded', String(!mobileMenu.classList.contains('hidden')));
-    nav.classList.toggle('bg-navy-950/95', !mobileMenu.classList.contains('hidden'));
-    nav.classList.toggle('nav-blur', !mobileMenu.classList.contains('hidden'));
-    nav.classList.toggle('border-white/10', !mobileMenu.classList.contains('hidden'));
-  });
-  mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-    mobileMenu.classList.add('hidden');
-    menuBtn.setAttribute('aria-expanded', 'false');
-    if (window.scrollY <= 20) {
-      nav.classList.remove('bg-navy-950/95','nav-blur','border-white/10');
-    }
-  }));
-
-  // ===== Properties: data + filters =====
-  const PROPERTY_TYPES = ['Industrial Building', 'Industrial Land', 'Commercial Land', 'Flexible-Use Land', 'Class AAA Corporate Office', 'Commercial Asset'];
-  const CORRIDORS = ['Border', 'North', 'Bajío', 'Central', 'Pacific'];
-
-  const TYPE_ICONS = {
-    'Industrial Building': 'M3 21h18M5 21V7l8-4v18M13 21V11l6 3v7M9 9h1m-1 4h1m-1 4h1',
-    'Industrial Land': 'M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l5.447 2.724A1 1 0 0021 18.83V8.05a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7',
-    'Flexible-Use Land': 'M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l5.447 2.724A1 1 0 0021 18.83V8.05a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7',
-    'Commercial Land': 'M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l5.447 2.724A1 1 0 0021 18.83V8.05a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7',
-    'Class AAA Corporate Office': 'M3 21h18M6 21V9l6-4 6 4v12M9 9h.01M9 13h.01M9 17h.01M15 9h.01M15 13h.01M15 17h.01',
-    'Commercial Asset': 'M3 9l1-5h16l1 5M4 9v10a1 1 0 001 1h14a1 1 0 001-1V9M4 9h16M9 21v-6h6v6',
-  };
-
-  // Live inventory. Add each new property to this array.
-  const properties = [
-    { name: 'Industrial Building A — ecoPARAGON, Lerma', city: 'Lerma, State of Mexico', size: '15,180.38 m²', type: 'Industrial Building', corridor: 'Central', status: 'Under construction', mode: 'Lease', url: 'nave-ecoparagon-lerma-estado-de-mexico-en.html', lat: 19.35, lng: -99.53,
-      photos: ['assets/images/properties/ecoparagon-lerma/render-nave.jpg', 'assets/images/properties/ecoparagon-lerma/render-oficinas.jpg', 'assets/images/properties/ecoparagon-lerma/plan-maestro.jpg', 'assets/images/properties/ecoparagon-lerma/obra-aerea.jpg'] },
-    { name: 'El Cardenal Industrial Building — Culiacán', city: 'Culiacán, Sinaloa', size: '2,006 m²', type: 'Industrial Building', corridor: 'Pacific', status: 'Delivery 2026', mode: 'Lease', url: 'nave-cardenal-culiacan-en.html', lat: 24.8091, lng: -107.3940,
-      photos: [
-        'assets/images/properties/cardenal-culiacan/interior-2.jpeg',
-        'assets/images/properties/cardenal-culiacan/aerial-1.jpg',
-      ] },
-    { name: 'Class A Industrial Building — San Luis Río Colorado', city: 'San Luis Río Colorado, Sonora', size: '19,880 m² (214,000 SqFt)', type: 'Industrial Building', corridor: 'Border', status: 'Available', mode: 'Lease', url: 'nave-san-luis-rio-colorado-en.html', lat: 32.4570, lng: -114.7728,
-      photos: [
-        'assets/images/properties/nave-san-luis-rio-colorado/exterior-2.jpeg',
-        'assets/images/properties/nave-san-luis-rio-colorado/exterior-1.jpeg',
-        'assets/images/properties/nave-san-luis-rio-colorado/exterior-3.jpeg',
-      ] },
-    { name: 'Class A Industrial Building — Building 1, INPARK San Luis Río Colorado', city: 'San Luis Río Colorado, Sonora', size: '16,964 m² (182,600 SqFt)', type: 'Industrial Building', corridor: 'Border', status: 'Available', mode: 'Ask', url: 'nave-edificio1-inpark-san-luis-rio-colorado-en.html', lat: 32.4518, lng: -114.7695,
-      photos: [
-        'assets/images/properties/edificio1-san-luis-rio-colorado/exterior-1.jpeg',
-        'assets/images/properties/edificio1-san-luis-rio-colorado/interior-1.jpeg',
-        'assets/images/properties/edificio1-san-luis-rio-colorado/aerial-1.jpeg',
-      ] },
-    { name: 'Class AAA Industrial Building — Ciénega de Flores, Nuevo León', city: 'Ciénega de Flores, Nuevo León', size: '67,220 m² leasable (97,777 m² land)', type: 'Industrial Building', corridor: 'North', status: 'Available', mode: 'Lease', url: 'nave-cienega-de-flores-nuevo-leon-en.html', lat: 25.9545, lng: -100.1520,
-      photos: [
-        'assets/images/properties/nave-cienega-de-flores/aerial-1.jpeg',
-        'assets/images/properties/nave-cienega-de-flores/aerial-2.jpeg',
-        'assets/images/properties/nave-cienega-de-flores/aerial-3.jpeg',
-        'assets/images/properties/nave-cienega-de-flores/aerial-4.jpeg',
-      ] },
-    { name: '8 Industrial Buildings — San Ramón Industrial Park, Nogales', city: 'Nogales, Sonora', size: '8 buildings · 1,255 to 17,856 m² (41,349 m² total)', type: 'Industrial Building', corridor: 'Border', status: 'Available', mode: 'Lease', url: 'naves-parque-industrial-san-ramon-nogales-en.html', lat: 31.2920, lng: -110.9440,
-      photos: [
-        'assets/images/properties/nogales-san-ramon/nave-12-exterior.jpeg',
-        'assets/images/properties/nogales-san-ramon/nave-10-exterior.jpeg',
-        'assets/images/properties/nogales-san-ramon/nave-15-exterior.jpeg',
-        'assets/images/properties/nogales-san-ramon/nave-12-interior.jpeg',
-      ] },
-    { name: 'Land & Commercial Asset — Blvd. Emiliano Zapata, Culiacán', city: 'Culiacán, Sinaloa', size: '10,248.70 m² land (2,434.54 m² built)', type: 'Commercial Asset', corridor: 'Pacific', status: 'Available', mode: 'Sale', url: 'terreno-blvd-emiliano-zapata-culiacan-en.html', lat: 24.77796, lng: -107.44174,
-      photos: [
-        'assets/images/properties/terreno-blvd-emiliano-zapata-culiacan/fachada-principal.jpeg',
-        'assets/images/properties/terreno-blvd-emiliano-zapata-culiacan/entrada-oficinas.jpeg',
-        'assets/images/properties/terreno-blvd-emiliano-zapata-culiacan/patio-maniobras.jpeg',
-        'assets/images/properties/terreno-blvd-emiliano-zapata-culiacan/acceso-blvd-zapata.jpeg',
-      ] },
-    { name: '2 Premium Lots — Calzada Camarón Sábalo, Mazatlán', city: 'Mazatlán, Sinaloa', size: '703.58 m² (Lot 1: 527.83 m² + Lot 2: 175.75 m²)', type: 'Commercial Land', corridor: 'Pacific', status: 'Available', mode: 'Sale', url: 'terreno-camaron-sabalo-mazatlan-en.html', lat: 23.2350, lng: -106.4170,
-      photos: [
-        'assets/images/properties/terreno-camaron-sabalo-mazatlan/aerial-lotes.jpeg',
-        'assets/images/properties/terreno-camaron-sabalo-mazatlan/ubicacion-zona-dorada.jpeg',
-      ] },
-    { name: '38-Hectare Land — Tijuana–Rosarito Free Highway', city: 'Tijuana, Baja California', size: '38 hectares (380,000 m²)', type: 'Flexible-Use Land', corridor: 'Border', status: 'Available', mode: 'Sale', url: 'terreno-38-hectareas-tijuana-rosarito-en.html', lat: 32.4176, lng: -117.0403,
-      photos: [
-        'assets/images/properties/terreno-38-hectareas-tijuana-rosarito/aerial-poligono.jpeg',
-        'assets/images/properties/terreno-38-hectareas-tijuana-rosarito/vista-3d-oblicua.jpeg',
-        'assets/images/properties/terreno-38-hectareas-tijuana-rosarito/mapa-ubicacion.jpeg',
-        'assets/images/properties/terreno-38-hectareas-tijuana-rosarito/aerial-vertical.jpeg',
-      ] },
-    { name: 'A01 Building — Nextipac II', city: 'Zapopan, Jalisco', size: '987.64 m² built (1,063.97 m² land)', type: 'Industrial Building', corridor: 'Pacific', status: 'Available', mode: 'Lease', url: 'elite-nextipac-ii-a01-en.html', lat: 20.79, lng: -103.465,
-      photos: ['assets/images/properties/elite-industrial/plano-nextipac-ii.jpg'] },
-    { name: 'B06 Building — Nextipac II', city: 'Zapopan, Jalisco', size: '892.00 m² built (856.67 m² land)', type: 'Industrial Building', corridor: 'Pacific', status: 'Available', mode: 'Lease', url: 'elite-nextipac-ii-b06-en.html', lat: 20.79, lng: -103.465,
-      photos: ['assets/images/properties/elite-industrial/plano-nextipac-ii.jpg'] },
-    { name: 'B18, B19 Building — Nextipac II', city: 'Zapopan, Jalisco', size: '1,976.29 m² built (2,219.05 m² land)', type: 'Industrial Building', corridor: 'Pacific', status: 'Available', mode: 'Lease', url: 'elite-nextipac-ii-b18-b19-en.html', lat: 20.79, lng: -103.465,
-      photos: ['assets/images/properties/elite-industrial/plano-nextipac-ii.jpg'] },
-    { name: 'A10 Building — Circuito Metropolitano I', city: 'Zapopan, Jalisco', size: '649.01 m² built (686.22 m² land)', type: 'Industrial Building', corridor: 'Pacific', status: 'Available', mode: 'Lease', url: 'elite-circuito-metropolitano-i-a10-en.html', lat: 20.61, lng: -103.34,
-      photos: ['assets/images/properties/elite-industrial/plano-circuito-metropolitano-i.jpg'] },
-    { name: 'B10 Building — Circuito Metropolitano I', city: 'Zapopan, Jalisco', size: '761.02 m² built (771.35 m² land)', type: 'Industrial Building', corridor: 'Pacific', status: 'Available', mode: 'Lease', url: 'elite-circuito-metropolitano-i-b10-en.html', lat: 20.61, lng: -103.34,
-      photos: ['assets/images/properties/elite-industrial/plano-circuito-metropolitano-i.jpg'] },
-    { name: 'A01 Building — Periférico Oriente II', city: 'Tonalá, Jalisco', size: '576.69 m² built (635.87 m² land)', type: 'Industrial Building', corridor: 'Pacific', status: 'Available', mode: 'Lease', url: 'elite-periferico-oriente-ii-a01-en.html', lat: 20.63, lng: -103.22,
-      photos: ['assets/images/properties/elite-industrial/plano-periferico-oriente-ii.jpg'] },
-    { name: 'A02 Building — Periférico Oriente II', city: 'Tonalá, Jalisco', size: '695.36 m² built (750.86 m² land)', type: 'Industrial Building', corridor: 'Pacific', status: 'Available', mode: 'Lease', url: 'elite-periferico-oriente-ii-a02-en.html', lat: 20.63, lng: -103.22,
-      photos: ['assets/images/properties/elite-industrial/plano-periferico-oriente-ii.jpg'] },
-    { name: 'A01, A02 Building — Periférico Oriente II', city: 'Tonalá, Jalisco', size: '1,272.05 m² built (1,386.73 m² land)', type: 'Industrial Building', corridor: 'Pacific', status: 'Available', mode: 'Lease', url: 'elite-periferico-oriente-ii-a01-a02-en.html', lat: 20.63, lng: -103.22,
-      photos: ['assets/images/properties/elite-industrial/plano-periferico-oriente-ii.jpg'] },
-    { name: 'B10 Building — Periférico Oriente II', city: 'Tonalá, Jalisco', size: '679.08 m² built (722.73 m² land)', type: 'Industrial Building', corridor: 'Pacific', status: 'Available', mode: 'Lease', url: 'elite-periferico-oriente-ii-b10-en.html', lat: 20.63, lng: -103.22,
-      photos: ['assets/images/properties/elite-industrial/plano-periferico-oriente-ii.jpg'] },
-    { name: 'D02 Building — Periférico Oriente II', city: 'Tonalá, Jalisco', size: '583.10 m² built (657.83 m² land)', type: 'Industrial Building', corridor: 'Pacific', status: 'Available', mode: 'Lease', url: 'elite-periferico-oriente-ii-d02-en.html', lat: 20.63, lng: -103.22,
-      photos: ['assets/images/properties/elite-industrial/plano-periferico-oriente-ii.jpg'] },
-    { name: 'D02, D03 Building — Periférico Oriente II', city: 'Tonalá, Jalisco', size: '1,245.27 m² built (1,390.71 m² land)', type: 'Industrial Building', corridor: 'Pacific', status: 'Available', mode: 'Lease', url: 'elite-periferico-oriente-ii-d02-d03-en.html', lat: 20.63, lng: -103.22,
-      photos: ['assets/images/properties/elite-industrial/plano-periferico-oriente-ii.jpg'] },
-  ];
-
-  const state = { tipo: 'All', corredor: 'All' };
-
-  function renderFilters() {
-    const tipoWrap = document.getElementById('filtro-tipo');
-    const corredorWrap = document.getElementById('filtro-corredor');
-
-    const tipoBtn = (label) => `<button type="button" data-tipo="${label}" aria-pressed="${state.tipo === label}" class="filtro-tipo-btn text-xs sm:text-sm px-4 py-2 rounded-sm border transition-colors ${state.tipo === label ? 'bg-gold-500 border-gold-500 text-navy-950 font-semibold' : 'border-white/15 text-slate-300 hover:border-gold-400'}">${label}</button>`;
-    tipoWrap.innerHTML = tipoBtn('All') + PROPERTY_TYPES.map(tipoBtn).join('');
-
-    const corredorBtn = (label) => `<button type="button" data-corredor="${label}" aria-pressed="${state.corredor === label}" class="filtro-corredor-btn text-xs sm:text-sm px-4 py-2 rounded-sm border transition-colors ${state.corredor === label ? 'bg-navy-700 border-gold-400 text-white' : 'border-white/10 text-slate-400 hover:border-gold-400'}">${label}</button>`;
-    corredorWrap.innerHTML = corredorBtn('All') + CORRIDORS.map(corredorBtn).join('');
-
-    tipoWrap.querySelectorAll('.filtro-tipo-btn').forEach(btn => btn.addEventListener('click', () => {
-      state.tipo = btn.dataset.tipo;
-      renderFilters();
-      renderProperties();
-    }));
-    corredorWrap.querySelectorAll('.filtro-corredor-btn').forEach(btn => btn.addEventListener('click', () => {
-      state.corredor = btn.dataset.corredor;
-      renderFilters();
-      renderProperties();
-    }));
-  }
-
-  function propertyCard(p) {
-    const badgeClass = p.status === 'Available'
-      ? 'bg-gold-500 text-navy-950'
-      : 'border border-gold-400/60 text-gold-400';
-    const photo = p.photos && p.photos.length ? p.photos[0] : '';
-    const media = photo
-      ? `<img src="${photo}" alt="${p.name}" loading="lazy" decoding="async" class="absolute inset-0 h-full w-full object-cover" onerror="this.remove()">`
-      : `<svg class="h-12 w-12 text-white/15" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="${TYPE_ICONS[p.type] || ''}"/></svg>`;
-    const photoCount = p.photos && p.photos.length > 1
-      ? `<span class="absolute bottom-3 right-3 bg-navy-950/80 text-white text-xs px-2 py-1 rounded-sm">1 / ${p.photos.length}</span>`
-      : '';
-    return `
-      <div class="border border-white/10 rounded-sm overflow-hidden card-hover">
-        <div class="h-44 bg-grid bg-navy-800 relative flex items-center justify-center">
-          ${media}
-          <span class="absolute top-4 left-4 z-10 text-xs font-semibold px-3 py-1 rounded-sm ${badgeClass}">${p.status}</span>
-          ${photoCount}
-        </div>
-        <div class="p-6">
-          <p class="text-xs uppercase tracking-wider text-gold-400 mb-2">${p.type} · ${p.corridor}</p>
-          <h3 class="text-white font-semibold text-lg mb-2">${p.name}</h3>
-          <p class="text-sm text-slate-400 mb-4">${p.city}</p>
-          <div class="flex items-center gap-3 text-sm text-slate-300 border-t border-white/10 pt-4">
-            <span>${p.size}</span>
-            <span class="text-white/20">·</span>
-            <span>${p.mode}</span>
-          </div>
-          ${p.url ? `<a href="${p.url}" class="mt-4 inline-flex items-center gap-1 text-sm text-gold-400 hover:text-gold-300 font-medium">View details →</a>` : ''}
-        </div>
-      </div>`;
-  }
-
-  function renderProperties() {
-    const filtered = properties.filter(p =>
-      (state.tipo === 'All' || p.type === state.tipo) &&
-      (state.corredor === 'All' || p.corridor === state.corredor)
-    );
-    document.getElementById('propiedades-grid').innerHTML = filtered.map(propertyCard).join('');
-    document.getElementById('propiedades-grid').classList.toggle('hidden', filtered.length === 0);
-    document.getElementById('propiedades-empty').classList.toggle('hidden', filtered.length !== 0);
-    document.getElementById('propiedades-count').textContent = `Showing ${filtered.length} of ${properties.length} properties`;
-  }
-
-  renderFilters();
-  renderProperties();
-
-  // ===== Properties map =====
-  function initPropertiesMap() {
-    const mapEl = document.getElementById('properties-map');
-    if (!mapEl || typeof L === 'undefined') return;
-
-    const map = L.map('properties-map', { scrollWheelZoom: false }).setView([23.6, -102.5], 5);
-
-    // Tiles de OpenStreetMap (no requieren API key). El tono oscuro se aplica por CSS (.leaflet-tile-pane).
-    // Nota: CARTO (basemaps.cartocdn.com) ahora exige API key y muestra "API KEY REQUIRED".
-    let tileErrors = 0, tileLoads = 0;
-    const baseLayer = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors',
-      maxZoom: 19,
-    }).addTo(map);
-    baseLayer.on('tileload', () => { tileLoads++; });
-    baseLayer.on('tileerror', () => {
-      tileErrors++;
-      if (tileErrors >= 4 && tileLoads === 0 && !mapEl.querySelector('.map-fallback-note')) {
-        const note = document.createElement('p');
-        note.className = 'map-fallback-note';
-        note.style.cssText = 'position:absolute;left:12px;right:12px;bottom:28px;z-index:1000;margin:0;padding:8px 12px;font-size:12px;color:#cbd5e1;background:rgba(7,15,28,.85);border:1px solid rgba(255,255,255,.1);';
-        note.textContent = 'The base map could not be loaded. Properties are listed below.';
-        mapEl.appendChild(note);
-      }
-    });
-
-    const goldIcon = L.divIcon({
-      className: '',
-      html: '<div style="width:16px;height:16px;border-radius:50%;background:#d4b45f;border:3px solid #0b1626;box-shadow:0 0 0 2px #d4b45f;"></div>',
-      iconSize: [16, 16],
-      iconAnchor: [8, 8],
-      popupAnchor: [0, -8],
-    });
-
-    const withCoords = properties.filter(p => p.lat && p.lng);
-    const bounds = [];
-
-    withCoords.forEach(p => {
-      const marker = L.marker([p.lat, p.lng], { icon: goldIcon }).addTo(map);
-      const photo = p.photos && p.photos[0] ? p.photos[0] : '';
-      const popupHtml = `
-        <div style="width:200px;font-family:Inter,sans-serif;">
-          ${photo ? `<img src="${photo}" alt="${p.name}" style="width:100%;height:100px;object-fit:cover;border-radius:2px;margin-bottom:8px;">` : ''}
-          <p style="font-size:10px;text-transform:uppercase;letter-spacing:0.05em;color:#a5812f;margin:0 0 4px;">${p.type}</p>
-          <p style="font-size:13px;font-weight:600;color:#0b1626;margin:0 0 4px;line-height:1.3;">${p.name}</p>
-          <p style="font-size:11px;color:#4b5563;margin:0 0 8px;">${p.city}</p>
-          ${p.url ? `<a href="${p.url}" style="font-size:12px;color:#a5812f;font-weight:600;text-decoration:none;">View details →</a>` : ''}
-        </div>`;
-      marker.bindPopup(popupHtml);
-      bounds.push([p.lat, p.lng]);
-    });
-
-    if (bounds.length > 1) {
-      map.fitBounds(bounds, { padding: [40, 40], maxZoom: 7 });
-    } else if (bounds.length === 1) {
-      map.setView(bounds[0], 6);
-    }
-  }
-  initPropertiesMap();
-
-  // Contact form: submits to Formspree via AJAX
-  const FORMSPREE_ID = 'mgogjlkw';
-  const contactForm = document.getElementById('contact-form');
-  const contactSubmit = document.getElementById('contact-submit');
-  const contactError = document.getElementById('contact-error');
-  const contactSuccess = document.getElementById('contact-success');
-
-  // Autofill when arriving from a property page's CTA
-  // (?propiedad_id=...&propiedad=...&ubicacion=...&tipo=...&operacion=...&origen=file.html#contacto)
-  (function prefillFromProperty(){
-    const params = new URLSearchParams(window.location.search);
-    const propertyId = params.get('propiedad_id');
-    if (!propertyId) return;
-
-    const propertyName = params.get('propiedad') || '';
-    const ubicacion = params.get('ubicacion') || '';
-    const operacion = params.get('operacion') || '';
-    const origen = params.get('origen') || '';
-
-    const fieldId = document.getElementById('field-property-id');
-    const fieldName = document.getElementById('field-property-name');
-    const fieldUrl = document.getElementById('field-property-url');
-    if (fieldId) fieldId.value = propertyId;
-    if (fieldName) fieldName.value = propertyName;
-    if (fieldUrl) fieldUrl.value = origen ? new URL(origen, window.location.href).href : '';
-
-    const mensaje = contactForm.querySelector('[name="mensaje"]');
-    if (mensaje && !mensaje.value) {
-      mensaje.value = `Hello, I would like information and availability regarding ${propertyName} (ID: ${propertyId}, Location: ${ubicacion}).`;
-    }
-
-    const necesidad = contactForm.querySelector('[name="necesidad"]');
-    if (necesidad) {
-      const match = operacion === 'Sale' ? 'Property Sale or Acquisition' : 'Site Selection & Expansion Advisory';
-      [...necesidad.options].some(opt => opt.value === match && (necesidad.value = match, true));
-    }
-  })();
-
-  contactForm.addEventListener('submit', function(e){
-    e.preventDefault();
-    contactError.classList.add('hidden');
-    contactSubmit.disabled = true;
-    contactSubmit.textContent = 'Sending…';
-
-    fetch(`https://formspree.io/f/${FORMSPREE_ID}`, {
-      method: 'POST',
-      body: new FormData(contactForm),
-      headers: { 'Accept': 'application/json' }
-    }).then(response => {
-      if (response.ok) {
-        contactForm.classList.add('hidden');
-        contactSuccess.classList.remove('hidden');
-        try {
-          const leadParams = {
-            property_id: contactForm.querySelector('[name="property_id"]').value || undefined,
-            property_name: contactForm.querySelector('[name="property_name"]').value || undefined,
-            necesidad: contactForm.querySelector('[name="necesidad"]').value || undefined
-          };
-          if (typeof gtag === 'function') gtag('event', 'generate_lead_property', leadParams);
-          if (typeof fbq === 'function') fbq('trackCustom', 'generate_lead_property', leadParams);
-          if (typeof fbq === 'function') {
-            const leadMeta = {};
-            if (leadParams.property_name) leadMeta.content_name = leadParams.property_name;
-            if (leadParams.necesidad) leadMeta.content_category = leadParams.necesidad;
-            fbq('track', 'Lead', leadMeta);
-          }
-        } catch (err) { /* never break the confirmation over a tracking error */ }
-      } else {
-        throw new Error('submit failed');
-      }
-    }).catch(() => {
-      contactError.classList.remove('hidden');
-      contactSubmit.disabled = false;
-      contactSubmit.textContent = 'Connect with a Managing Partner';
-    });
-  });
-</script>
-
+<script src="assets/data/propiedades.js?v=20261128"></script>
+<script src="assets/js/home.js?v=20261128"></script>
 <script src="assets/js/cookie-consent.js" defer></script>
 <script src="assets/js/site-enhancements.js" defer></script>
 </body>
