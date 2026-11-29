@@ -73,9 +73,9 @@ window.KLAROCK_PROPERTIES = [
    "zh": "2,006 平方米"
   },
   "status": {
-   "es": "Entrega 2026",
-   "en": "Delivery 2026",
-   "zh": "2026年交付"
+   "es": "Entrega por confirmar",
+   "en": "Delivery to be confirmed",
+   "zh": "交付时间待确认"
   },
   "state": "sin",
   "type": "nave",
