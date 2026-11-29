@@ -11,6 +11,7 @@
   var AREAS = { a1: [0, 1000], a2: [1000, 5000], a3: [5000, 20000], a4: [20000, Infinity] };
   var KEYS = { op: 'op', clase: 'type', edo: 'state', m2: 'area' };   // URL parameter -> filter
   var state = { op: '', type: '', state: '', area: '', sort: 'rank' };
+  var hero = $('#hero-search');
 
   /* ---------- menu ---------- */
   var menuBtn = $('#menu-btn'), menu = $('#mobile-menu');
@@ -37,7 +38,7 @@
   }
   function card(p) {
     var img = p.img
-      ? '<img src="' + p.img.s + '" srcset="' + p.img.s + ' 640w, ' + p.img.l + ' ' + p.img.w + 'w" sizes="(min-width: 960px) 260px, (min-width: 640px) 45vw, 92vw" alt="' + esc(p.name[L]) + '" loading="lazy" decoding="async">'
+      ? '<img src="' + p.img.s + '" srcset="' + p.img.s + ' 640w, ' + p.img.l + ' ' + p.img.w + 'w" sizes="(min-width: 1600px) 30vw, (min-width: 960px) 260px, (min-width: 640px) 45vw, 92vw" alt="' + esc(p.name[L]) + '" loading="lazy" decoding="async">'
       : '';
     var status = p.available ? '' : '<span class="tag tag-alt">' + esc(p.status[L]) + '</span>';
     return '<article class="card" data-id="' + p.id + '">' +
@@ -77,7 +78,7 @@
   }
   function syncControls() {
     $$('[data-filter]').forEach(function (el) { el.value = state[el.getAttribute('data-filter')]; });
-    $$('[data-op]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-op') === state.op)); });
+    $$('input[name=op]', hero).forEach(function (r) { r.checked = r.value === state.op; });
   }
   function syncUrl() {
     var q = new URLSearchParams(location.search);
@@ -92,12 +93,11 @@
   $$('[data-filter]').forEach(function (el) {
     el.addEventListener('change', function () { state[el.getAttribute('data-filter')] = el.value; apply(); });
   });
-  $$('[data-op]').forEach(function (b) {
-    b.addEventListener('click', function () { state.op = b.getAttribute('data-op'); apply(); });
+  $$('input[name=op]', hero).forEach(function (r) {
+    r.addEventListener('change', function () { state.op = r.value; apply(); });
   });
   $('#filtros-limpiar').addEventListener('click', function () { state.op = state.type = state.state = state.area = ''; state.sort = 'rank'; apply(); });
 
-  var hero = $('#hero-search');
   hero.addEventListener('submit', function (e) {
     e.preventDefault();
     var f = new FormData(hero);

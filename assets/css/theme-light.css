@@ -102,7 +102,7 @@ body.light .klarock-tabla td { border-bottom-color:var(--line); }
 
 /* ---- con la cabecera compartida (ya no es fija) ---- */
 body.light main > section:first-child { padding-top:48px; padding-bottom:40px; }
-body.light .rp-tabbar { top:74px; }
+body.light .rp-tabbar { top:calc(var(--head) + 1px); }
 
 /* ---- ficha de propiedad ---- */
 body.light main > section.kl-prop-head:first-child { padding-bottom:22px; border:0; }
@@ -126,8 +126,20 @@ body.light .kl-cta-card > button { color:var(--ink); border-color:#aab2bd; }
   body.light .kl-mosaic.n3 .kl-shot, body.light .kl-mosaic.n4 .kl-shot, body.light .kl-mosaic.n5 .kl-shot { aspect-ratio:auto; }
   body.light .kl-mosaic.n3 .kl-shot:first-child, body.light .kl-mosaic.n4 .kl-shot:first-child, body.light .kl-mosaic.n5 .kl-shot:first-child { grid-row:span 2; }
 }
-@media (min-width:1024px) { body.light .kl-aside { position:sticky; top:96px; align-self:start; } }
+@media (min-width:1024px) { body.light .kl-aside { position:sticky; top:calc(var(--head) + 24px); align-self:start; } }
 
 @media (max-width:1023px) { body.light .kl-gallery + section .kl-aside { order:-1; } }
 body.light .kl-gallery + section table td:first-child { padding-left:14px; }
 body.light .kl-gallery + section table td:last-child { padding-right:14px; }
+
+/* ---- monitores grandes: fichas, listados y reporte usan el ancho de la pantalla ---- */
+@media (min-width:1500px) {
+  body.light main .max-w-5xl, body.light main .max-w-6xl, body.light:has(.kl-gallery) main .max-w-4xl, body.light:has(main .card-hover) main .max-w-4xl, body.light:has(main .card-hover) main .max-w-7xl { max-width:none; padding-left:var(--g); padding-right:var(--g); }
+  body.light .rp-tabs, body.light .rp-wrap { max-width:none; padding-left:var(--g); padding-right:var(--g); }
+  body.light main .grid:has(> .card-hover) { grid-template-columns:repeat(auto-fill,minmax(19rem,1fr)); }
+  body.light .kl-gallery + section > div { grid-template-columns:minmax(0,1fr) 26rem; }
+  body.light .kl-gallery + section > div > .lg\:col-span-2 { grid-column:auto; }
+  body.light .kl-gallery + section p { max-width:80ch; }
+  body.light .kl-mosaic.n3, body.light .kl-mosaic.n4, body.light .kl-mosaic.n5 { grid-auto-rows:clamp(210px,13vw,360px); }
+  body.light .kl-mosaic.n1 .kl-shot { max-height:clamp(460px,34vw,760px); }
+}

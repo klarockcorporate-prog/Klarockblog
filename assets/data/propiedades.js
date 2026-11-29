@@ -236,10 +236,10 @@ window.KLAROCK_PROPERTIES = [
   ],
   "rank": 0,
   "img": {
-   "s": "assets/images/web/nave-cienega-de-flores-aerial-1-640.webp",
-   "l": "assets/images/web/nave-cienega-de-flores-aerial-1-1200.webp",
-   "w": 1200,
-   "h": 675
+   "s": "assets/images/web/nave-cienega-de-flores-aerial-2-640.webp",
+   "l": "assets/images/web/nave-cienega-de-flores-aerial-2-720.webp",
+   "w": 720,
+   "h": 1280
   }
  },
  {
