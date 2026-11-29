@@ -9,7 +9,7 @@ Datos de inventario: superficies, rentas y especificaciones provienen de las fic
 ## Inventario y guías (es)
 - [Naves industriales en renta y venta en México](https://klarock.mx/naves-industriales-mexico.html): guía y todo el inventario de naves, por ciudad
 - [Terrenos industriales en venta en México](https://klarock.mx/terrenos-industriales-mexico.html): cómo evaluar un terreno industrial y cómo trabajamos la selección de sitio
-- [Naves industriales en renta en Guadalajara (Zapopan y Tonalá)](https://klarock.mx/naves-industriales-guadalajara.html): 11 naves de 577 a 1,976 m²
+- [Naves industriales en renta en Guadalajara (Zapopan, Tlajomulco y Tonalá)](https://klarock.mx/naves-industriales-guadalajara.html): 11 naves de 577 a 1,976 m²
 - [Naves industriales en San Luis Río Colorado, Sonora](https://klarock.mx/naves-industriales-san-luis-rio-colorado.html): 2 naves Clase A
 - [Naves industriales en renta en Nogales, Sonora](https://klarock.mx/naves-industriales-nogales-sonora.html): 8 naves en Parque Industrial San Ramón
 - [Nave industrial Clase AAA en renta, Monterrey (Ciénega de Flores)](https://klarock.mx/nave-industrial-clase-aaa-monterrey.html): 67,220 m² rentables

@@ -83,8 +83,8 @@ window.KLAROCK_PROPERTIES = [
   "available": false,
   "min": 2006,
   "max": 2006,
-  "lat": 24.8091,
-  "lng": -107.394,
+  "lat": 24.75244,
+  "lng": -107.45877,
   "photos": [
    "assets/images/properties/cardenal-culiacan/interior-2.jpeg",
    "assets/images/properties/cardenal-culiacan/aerial-1.jpg"
@@ -590,9 +590,9 @@ window.KLAROCK_PROPERTIES = [
    "zh": "A10, Circuito Metropolitano I"
   },
   "city": {
-   "es": "Zapopan, Jalisco",
-   "en": "Zapopan, Jalisco",
-   "zh": "Zapopan, Jalisco（哈利斯科州）"
+   "es": "Tlajomulco de Zúñiga, Jalisco",
+   "en": "Tlajomulco de Zúñiga, Jalisco",
+   "zh": "Tlajomulco de Zúñiga, Jalisco（哈利斯科州）"
   },
   "size": {
    "es": "649.01 m² construidos (686.22 m² terreno)",
@@ -610,8 +610,8 @@ window.KLAROCK_PROPERTIES = [
   "available": true,
   "min": 649.01,
   "max": 649.01,
-  "lat": 20.61,
-  "lng": -103.34,
+  "lat": 20.45876,
+  "lng": -103.44145,
   "photos": [
    "assets/images/properties/elite-industrial/plano-circuito-metropolitano-i.jpg"
   ],
@@ -619,7 +619,7 @@ window.KLAROCK_PROPERTIES = [
   "unit": {
    "name": "A10",
    "park": "Circuito Metropolitano I",
-   "town": "Zapopan",
+   "town": "Tlajomulco",
    "built": "649.01 m²",
    "land": "686.22 m²"
   }
@@ -637,9 +637,9 @@ window.KLAROCK_PROPERTIES = [
    "zh": "B10, Circuito Metropolitano I"
   },
   "city": {
-   "es": "Zapopan, Jalisco",
-   "en": "Zapopan, Jalisco",
-   "zh": "Zapopan, Jalisco（哈利斯科州）"
+   "es": "Tlajomulco de Zúñiga, Jalisco",
+   "en": "Tlajomulco de Zúñiga, Jalisco",
+   "zh": "Tlajomulco de Zúñiga, Jalisco（哈利斯科州）"
   },
   "size": {
    "es": "761.02 m² construidos (771.35 m² terreno)",
@@ -657,8 +657,8 @@ window.KLAROCK_PROPERTIES = [
   "available": true,
   "min": 761.02,
   "max": 761.02,
-  "lat": 20.61,
-  "lng": -103.34,
+  "lat": 20.45876,
+  "lng": -103.44145,
   "photos": [
    "assets/images/properties/elite-industrial/plano-circuito-metropolitano-i.jpg"
   ],
@@ -666,7 +666,7 @@ window.KLAROCK_PROPERTIES = [
   "unit": {
    "name": "B10",
    "park": "Circuito Metropolitano I",
-   "town": "Zapopan",
+   "town": "Tlajomulco",
    "built": "761.02 m²",
    "land": "771.35 m²"
   }
