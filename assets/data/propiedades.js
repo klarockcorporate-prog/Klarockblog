@@ -469,8 +469,8 @@ window.KLAROCK_PROPERTIES = [
   "available": true,
   "min": 987.64,
   "max": 987.64,
-  "lat": 20.79,
-  "lng": -103.465,
+  "lat": 20.78346,
+  "lng": -103.51345,
   "photos": [
    "assets/images/properties/elite-industrial/plano-nextipac-ii.jpg"
   ],
@@ -516,8 +516,8 @@ window.KLAROCK_PROPERTIES = [
   "available": true,
   "min": 892,
   "max": 892,
-  "lat": 20.79,
-  "lng": -103.465,
+  "lat": 20.78346,
+  "lng": -103.51345,
   "photos": [
    "assets/images/properties/elite-industrial/plano-nextipac-ii.jpg"
   ],
@@ -563,8 +563,8 @@ window.KLAROCK_PROPERTIES = [
   "available": true,
   "min": 1976.29,
   "max": 1976.29,
-  "lat": 20.79,
-  "lng": -103.465,
+  "lat": 20.78346,
+  "lng": -103.51345,
   "photos": [
    "assets/images/properties/elite-industrial/plano-nextipac-ii.jpg"
   ],
@@ -704,8 +704,8 @@ window.KLAROCK_PROPERTIES = [
   "available": true,
   "min": 576.69,
   "max": 576.69,
-  "lat": 20.63,
-  "lng": -103.22,
+  "lat": 20.62324,
+  "lng": -103.20992,
   "photos": [
    "assets/images/properties/elite-industrial/plano-periferico-oriente-ii.jpg"
   ],
@@ -751,8 +751,8 @@ window.KLAROCK_PROPERTIES = [
   "available": true,
   "min": 695.36,
   "max": 695.36,
-  "lat": 20.63,
-  "lng": -103.22,
+  "lat": 20.62324,
+  "lng": -103.20992,
   "photos": [
    "assets/images/properties/elite-industrial/plano-periferico-oriente-ii.jpg"
   ],
@@ -798,8 +798,8 @@ window.KLAROCK_PROPERTIES = [
   "available": true,
   "min": 1272.05,
   "max": 1272.05,
-  "lat": 20.63,
-  "lng": -103.22,
+  "lat": 20.62324,
+  "lng": -103.20992,
   "photos": [
    "assets/images/properties/elite-industrial/plano-periferico-oriente-ii.jpg"
   ],
@@ -845,8 +845,8 @@ window.KLAROCK_PROPERTIES = [
   "available": true,
   "min": 679.08,
   "max": 679.08,
-  "lat": 20.63,
-  "lng": -103.22,
+  "lat": 20.62324,
+  "lng": -103.20992,
   "photos": [
    "assets/images/properties/elite-industrial/plano-periferico-oriente-ii.jpg"
   ],
@@ -892,8 +892,8 @@ window.KLAROCK_PROPERTIES = [
   "available": true,
   "min": 583.1,
   "max": 583.1,
-  "lat": 20.63,
-  "lng": -103.22,
+  "lat": 20.62324,
+  "lng": -103.20992,
   "photos": [
    "assets/images/properties/elite-industrial/plano-periferico-oriente-ii.jpg"
   ],
@@ -939,8 +939,8 @@ window.KLAROCK_PROPERTIES = [
   "available": true,
   "min": 1245.27,
   "max": 1245.27,
-  "lat": 20.63,
-  "lng": -103.22,
+  "lat": 20.62324,
+  "lng": -103.20992,
   "photos": [
    "assets/images/properties/elite-industrial/plano-periferico-oriente-ii.jpg"
   ],
